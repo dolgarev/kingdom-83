@@ -299,4 +299,4 @@ and tests rely on invariants and/or this contract.
   `tests/conformance.adb` with fixtures in `tests/fixtures/`.
 - `kingdom-3y7.*`, `kingdom-68j.*`, `kingdom-aoj.*` — fixes to the three
   independent implementations according to this specification.
-- `kingdom-byw.*` — tests, Makefile, CI, README, and compiler flags.
+- `kingdom-byw.*` — tests, Makefile, README, and compiler flags.

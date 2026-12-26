@@ -123,7 +123,7 @@ cd kingdom_83/src
 gnatmake -gnat83 kingdom.adb
 ```
 
-## Tests and CI
+## Tests
 
 `make test` builds the three implementations and runs two kinds of Ada tests.
 
@@ -154,11 +154,6 @@ than computed by a copy of the game rules at test time.
 ```bash
 make test
 ```
-
-A GitHub Actions workflow in `.github/workflows/ci.yml` runs directly in a
-`debian:trixie-slim` container: it installs `git`, `gnat`, and `gprbuild`,
-builds the three implementations, and runs the unit and conformance tests on
-pushes and pull requests.
 
 ## Historical context
 

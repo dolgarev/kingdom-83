@@ -37,8 +37,8 @@ Legend: `83` — `kingdom_83/src/kingdom_original.adb`;
 | 22 | Modern SPARK/contracts | meaningful Pre/Post, no tautologies, `-gnata`, valid SPARK claim | — | — | `pragma Pure` with impure children; `SPARK_Mode=>On`; `Post ... or else True`; `Feed_People` Pre allows `<0`; no `-gnata` | `kingdom-aoj.7` |
 | 23 | Magic numbers, dead code | named constants, no dead branches | numbers in code, `if Year<=10`, filename `kingdom_original.adb` mismatches unit `Kingdom` | numbers in code, dead `Starved<0`, `Immigrants<0` | numbers in code, dead checks, extra conditions | `kingdom-3y7.8`, `kingdom-68j.9`, `kingdom-aoj.10` |
 | 24 | Build | `-O2`, no warnings | `-gnat83 -gnatwa`, no `-O2` | same | `-gnat2022 -gnatwa`, no `-O2` or `-gnata` | `kingdom-byw.5` |
-| 25 | Tests and CI | `make test`, conformance, CI | none | none | none | `kingdom-byw.1`, `kingdom-byw.2`, `kingdom-byw.3` |
-| 26 | Documentation | README reflects three independent implementations, specification, Docker, tests, CI | README outdated and mixes versions | — | — | `kingdom-byw.4` |
+| 25 | Tests | `make test`, conformance | none | none | none | `kingdom-byw.1`, `kingdom-byw.2` |
+| 26 | Documentation | README reflects three independent implementations, specification, Docker, tests | README outdated and mixes versions | — | — | `kingdom-byw.4` |
 
 ## New differences found during review
 
