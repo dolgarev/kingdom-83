@@ -5,18 +5,37 @@ on:
     branches: [dev, main]
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   build-and-test:
     runs-on: ubuntu-latest
+    container:
+      image: debian:trixie-slim
     steps:
+      - name: Install build dependencies
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends git gnat gprbuild
+          rm -rf /var/lib/apt/lists/*
+
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Build Docker toolchain image
-        run: make image
-
       - name: Build all three implementations
-        run: make build
+        run: |
+          mkdir -p kingdom_83/dest kingdom_83_plus/dest kingdom_modern/dest
+          gprbuild -P kingdom_83/kingdom_83.gpr
+          gprbuild -P kingdom_83_plus/kingdom_83_plus.gpr
+          gprbuild -P kingdom_modern/kingdom_modern.gpr
 
-      - name: Run conformance tests
-        run: make test
+      - name: Run unit and conformance tests
+        run: |
+          mkdir -p tests/dest
+          gprbuild -P tests/unit_plus.gpr
+          gprbuild -P tests/unit_modern.gpr
+          gprbuild -P tests/conformance.gpr
+          ./tests/dest/unit_plus
+          ./tests/dest/unit_modern
+          ./tests/dest/conformance

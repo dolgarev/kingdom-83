@@ -155,8 +155,10 @@ than computed by a copy of the game rules at test time.
 make test
 ```
 
-A GitHub Actions workflow in `.github/workflows/ci.yml` builds the Docker
-image, runs `make build` and executes `make test` on pushes and pull requests.
+A GitHub Actions workflow in `.github/workflows/ci.yml` runs directly in a
+`debian:trixie-slim` container: it installs `git`, `gnat`, and `gprbuild`,
+builds the three implementations, and runs the unit and conformance tests on
+pushes and pull requests.
 
 ## Historical context
 
