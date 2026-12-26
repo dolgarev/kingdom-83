@@ -1,149 +1,175 @@
-with Ada.Text_IO;
-with Ada.Numerics.Discrete_Random;
-with Ada.Numerics.Float_Random;
+package body Kingdom.Logic with SPARK_Mode => On is
 
-package body Kingdom.Logic is
-
-   package TIO renames Ada.Text_IO;
-
-   -- Random Number Generation for different types
-   package Random_Land is new Ada.Numerics.Discrete_Random (Land_Area);
-   package Random_Bushel is new Ada.Numerics.Discrete_Random (Bus_Count);
-   package Random_Integer is new Ada.Numerics.Discrete_Random (Integer);
-
-   Land_Gen   : Random_Land.Generator;
-   Bush_Gen   : Random_Bushel.Generator;
-   Int_Gen    : Random_Integer.Generator;
-   Float_Gen  : Ada.Numerics.Float_Random.Generator;
+   procedure Next_Random
+     (State : in out Game_State;
+      Low   : Long_Integer;
+      High  : Long_Integer;
+      Value : out Long_Integer)
+     with Pre =>
+       Invariant (State)
+       and then Low >= 0
+       and then High >= Low
+       and then High - Low <= 100,
+          Post =>
+            Invariant (State)
+            and then Value >= Low
+            and then Value <= High
+   is
+      Span : constant Long_Integer := High - Low + 1;
+   begin
+      State.Seed := (Rng_Multiplier * State.Seed) mod Rng_Modulus;
+      Value := Low + (State.Seed * Span) / Rng_Modulus;
+   end Next_Random;
 
    procedure Initialize (State : out Game_State) is
    begin
-      State := (Year           => 1,
-                Population     => 100,
-                Grain          => 2800,
-                Land           => 1000,
-                Yield          => 3,
-                Rats_Ate       => 200,
-                Land_Price     => 19,
-                Starved        => 0,
-                Immigrants     => 5,
-                Total_Starved  => 0,
-                others         => 0);
-      
-      -- Reset generators
-      Random_Land.Reset (Land_Gen);
-      Random_Bushel.Reset (Bush_Gen);
-      Random_Integer.Reset (Int_Gen);
-      Ada.Numerics.Float_Random.Reset (Float_Gen);
+      State.Year := 1;
+      State.Years_Played := 0;
+      State.Population := Initial_Population;
+      State.Population_Ref := Initial_Population;
+      State.Grain := Initial_Grain;
+      State.Land := Initial_Land;
+      State.Yield := Initial_Yield;
+      State.Rats_Ate := Initial_Rats;
+      State.Land_Price := Min_Land_Price;
+      State.Starved := 0;
+      State.Immigrants := Initial_Immigrants;
+      State.Plague_Deaths := 0;
+      State.Plague_Struck := False;
+      State.Total_Starved := 0;
+      State.Starvation_Sum := 0;
+      State.Seed := Initial_Seed;
+      State.Outcome := Playing;
    end Initialize;
 
-   procedure Display_Status (State : Game_State) is
+   procedure Prepare_Land_Price (State : in out Game_State) is
+      Price : Long_Integer := 0;
    begin
-      TIO.New_Line;
-      TIO.Put_Line ("HAMURABI: I BEG TO REPORT TO YOU,");
-      TIO.Put ("IN YEAR " & Year_Number'Image (State.Year) & ", ");
-      TIO.Put (People_Count'Image (State.Starved) & " PEOPLE STARVED, ");
-      TIO.Put_Line (People_Count'Image (State.Immigrants) & " CAME TO THE CITY.");
+      Next_Random (State, Min_Land_Price, Max_Land_Price, Price);
+      State.Land_Price := Price;
+   end Prepare_Land_Price;
 
-      if State.Plague_Deaths > 0 then
-         TIO.Put_Line ("A HORRIBLE PLAGUE STRUCK! " & People_Count'Image (State.Plague_Deaths) & " PEOPLE DIED.");
-      end if;
-
-      TIO.Put_Line ("POPULATION IS NOW " & People_Count'Image (State.Population));
-      TIO.Put_Line ("THE CITY NOW OWNS " & Land_Area'Image (State.Land) & " ACRES.");
-      TIO.Put_Line ("YOU HARVESTED " & Bus_Count'Image (State.Yield) & " BUSHELS PER ACRE.");
-      TIO.Put_Line ("RATS ATE " & Bus_Count'Image (State.Rats_Ate) & " BUSHELS.");
-      TIO.Put_Line ("YOU NOW HAVE " & Bus_Count'Image (State.Grain) & " BUSHELS IN STORE.");
-      TIO.New_Line;
-   end Display_Status;
-
-   procedure Buy_Land (State : in out Game_State; Amount : Land_Area) is
-      Price : constant Bus_Count := Bus_Count (Amount) * State.Land_Price;
+   procedure Buy_Land (State : in out Game_State; Amount : Long_Integer) is
+      Price : constant Long_Integer := State.Land_Price;
    begin
-      State.Land  := State.Land + Amount;
-      State.Grain := State.Grain - Price;
+      State.Land := State.Land + Amount;
+      State.Grain := State.Grain - Amount * Price;
    end Buy_Land;
 
-   procedure Sell_Land (State : in out Game_State; Amount : Land_Area) is
-      Gain : constant Bus_Count := Bus_Count (Amount) * State.Land_Price;
+   procedure Sell_Land (State : in out Game_State; Amount : Long_Integer) is
+      Price : constant Long_Integer := State.Land_Price;
    begin
-      State.Land  := State.Land - Amount;
-      State.Grain := State.Grain + Gain;
+      State.Land := State.Land - Amount;
+      State.Grain := State.Grain + Amount * Price;
    end Sell_Land;
 
-   procedure Feed_People (State : in out Game_State; Amount : Bushel_Count) is
-      Num_Fed : constant People_Count := People_Count (Amount / 20);
+   procedure Feed_People (State : in out Game_State; Amount : Long_Integer) is
+      Fed : constant Long_Integer := Amount / Food_Per_Person;
    begin
-      State.Grain   := State.Grain - Bus_Count (Amount);
-      State.Starved := (if State.Population > Num_Fed then State.Population - Num_Fed else 0);
+      State.Population_Ref := State.Population;
+      State.Grain := State.Grain - Amount;
+      if Fed >= State.Population then
+         State.Starved := 0;
+      else
+         State.Starved := State.Population - Fed;
+      end if;
    end Feed_People;
 
-   procedure Plant_Seeds (State : in out Game_State; Amount : Land_Area) is
-      use Ada.Numerics.Float_Random;
-      Needs : constant Bus_Count := Bus_Count (Amount / 2);
+   procedure Plant_Seeds (State : in out Game_State; Amount : Long_Integer) is
+      Needs    : constant Long_Integer := Amount / Seed_Divisor;
+      Harvest  : Long_Integer := 0;
+      Rat_Roll : Long_Integer := 0;
    begin
       State.Grain := State.Grain - Needs;
-      
-      -- Calculation of yield and rats for the next report
-      State.Yield := Bus_Count (Random_Integer.Random (Int_Gen) mod 5 + 1);
-      
+      Next_Random (State, Min_Yield, Max_Yield, Harvest);
+      State.Yield := Harvest;
       State.Rats_Ate := 0;
-      if Random (Float_Gen) < 0.2 then
-         declare
-            Factor : constant Bus_Count := Bus_Count (Random_Integer.Random (Int_Gen) mod 4 + 2);
-         begin
-            State.Rats_Ate := State.Grain / Factor;
-         end;
+      Next_Random (State, 1, 5, Rat_Roll);
+      if Rat_Roll mod 2 = 0 then
+         State.Rats_Ate := State.Grain / Rat_Roll;
       end if;
-      
-      State.Grain := State.Grain + Bus_Count (Amount) * State.Yield - State.Rats_Ate;
+      State.Grain := State.Grain - State.Rats_Ate + Amount * State.Yield;
    end Plant_Seeds;
 
-   procedure Process_Yearly_Events (State : in out Game_State) is
-      use Ada.Numerics.Float_Random;
+   procedure Process_Events (State : in out Game_State) is
+      Roll         : Long_Integer := 0;
+      Newcomers    : Long_Integer := 0;
+      Survivors    : Long_Integer := 0;
+      Year_Percent : Long_Integer := 0;
+      Plague_Roll  : Long_Integer := 0;
    begin
-      -- Plague
-      State.Plague_Deaths := 0;
-      if Random (Float_Gen) < 0.15 then
-         State.Plague_Deaths := State.Population / 2;
-         State.Population    := State.Population - State.Plague_Deaths;
+      if State.Population_Ref > 0 then
+         Year_Percent :=
+           (100 * State.Starved) / State.Population_Ref;
+      else
+         Year_Percent := 0;
       end if;
 
-      -- Starvation check
-      if Float (State.Starved) > Float (State.Population) * 0.45 then
-         TIO.Put_Line ("YOU STARVED " & People_Count'Image (State.Starved) & " PEOPLE IN ONE YEAR!!!");
-         TIO.Put_Line ("DUE TO THIS EXTREME MISMANAGEMENT, YOU HAVE BEEN IMPEACHED!");
-         State.Year := 11;
+      State.Plague_Deaths := 0;
+      State.Plague_Struck := False;
+
+      if 100 * State.Starved >
+        Impeach_Percent * State.Population_Ref
+      then
+         State.Years_Played := State.Years_Played + 1;
+         State.Total_Starved := State.Total_Starved + State.Starved;
+         State.Starvation_Sum := State.Starvation_Sum + Year_Percent;
+         if State.Starved >= State.Population_Ref then
+            State.Population := 0;
+         else
+            State.Population := State.Population_Ref - State.Starved;
+         end if;
+         State.Immigrants := 0;
+         State.Outcome := Impeached;
          return;
       end if;
 
+      State.Years_Played := State.Years_Played + 1;
       State.Total_Starved := State.Total_Starved + State.Starved;
-      State.Population    := State.Population - State.Starved;
+      State.Starvation_Sum := State.Starvation_Sum + Year_Percent;
+      State.Population := State.Population_Ref - State.Starved;
 
-      -- Immigration
-      declare
-         Imm : constant Integer := (Random_Integer.Random (Int_Gen) mod 5 + 1) * 
-                                   (20 * Integer (State.Land) + Integer (State.Grain)) / 
-                                   (Integer (State.Population) * 100 + 1);
-      begin
-         State.Immigrants := (if Imm > 0 then People_Count (Imm) else 0);
-      end;
-      State.Population := State.Population + State.Immigrants;
-
-      -- Update land price for next year
-      State.Land_Price := Bus_Count (Random_Integer.Random (Int_Gen) mod 10 + 17);
-      
-      State.Year := State.Year + 1;
-   end Process_Yearly_Events;
-
-   procedure Display_Final_Report (State : Game_State) is
-   begin
-      if State.Year = 11 then
-         TIO.New_Line;
-         TIO.Put_Line ("IN YOUR 10-YEAR TERM OF OFFICE, " & People_Count'Image (State.Total_Starved) & " PEOPLE STARVED.");
-         TIO.Put_Line ("YOU ENDED WITH " & Land_Area'Image (State.Land) & " ACRES PER PERSON.");
-         TIO.Put_Line ("SO LONG FOR NOW.");
+      Next_Random (State, 1, 5, Roll);
+      if State.Population_Ref = 0 then
+         Newcomers := 0;
+      else
+         Newcomers :=
+           (Roll * (20 * State.Land + State.Grain))
+             / (100 * State.Population_Ref)
+           + 1;
       end if;
-   end Display_Final_Report;
+      State.Immigrants := Newcomers;
+      State.Population := State.Population + Newcomers;
+
+      Next_Random (State, 1, 100, Plague_Roll);
+      if Plague_Roll <= Plague_Percent then
+         State.Plague_Struck := True;
+         Survivors := State.Population / 2;
+         State.Plague_Deaths := State.Population - Survivors;
+         State.Population := Survivors;
+      end if;
+
+      if State.Year >= Term_Years then
+         State.Outcome := Completed;
+      else
+         State.Year := State.Year + 1;
+      end if;
+   end Process_Events;
+
+   function Average_Starvation (State : Game_State) return Long_Integer is
+   begin
+      if State.Years_Played > 0 then
+         return State.Starvation_Sum / State.Years_Played;
+      end if;
+      return 0;
+   end Average_Starvation;
+
+   function Land_Per_Person (State : Game_State) return Long_Integer is
+   begin
+      if State.Population > 0 then
+         return State.Land / State.Population;
+      end if;
+      return 0;
+   end Land_Per_Person;
 
 end Kingdom.Logic;
