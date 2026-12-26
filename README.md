@@ -56,6 +56,9 @@ compiler flags, static linking, direct GPRbuild usage, and test details.
 - [`docs/euforia.md`](docs/euforia.md) — the normalized Kingdom of Euphoria
   specification: provenance, state, annual cycle, events, war, scoring,
   input/output, normalized source bugs and deterministic RNG contract.
+- [`docs/euforia-history.md`](docs/euforia-history.md) — historical variants
+  and provenance: the 1981 Tiny BASIC version, the 1984 D3-28 BASIC listing,
+  and the 1998 C version, with copyright and copying notes.
 - [`docs/development.md`](docs/development.md) — build instructions, project
   layout, static binaries, and the test suite.
 

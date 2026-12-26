@@ -30,6 +30,11 @@ behavior. It does not copy the upstream C source or Russian UI text; all
 repository content and UI text are original English. Attribution and licensing
 details for binaries are recorded separately (task `kingdom-jnn.10`).
 
+Earlier historical variants of the game (the 1981 Tiny BASIC version and the
+1984 D3-28 BASIC listing) are recorded in
+[`euforia-history.md`](euforia-history.md). They are not the reference for
+this specification.
+
 ## 2. Notation
 
 - All resource values are nonnegative integers; all fractions use integer

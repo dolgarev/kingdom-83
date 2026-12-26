@@ -25,6 +25,13 @@ documentation. The upstream project's Apache-2.0 license and attribution are
 recorded here for provenance; nothing in this repository grants rights to
 upstream material beyond what its own license provides.
 
+Earlier historical variants of the game are described in
+[`docs/euforia-history.md`](docs/euforia-history.md): the 1981 Tiny BASIC
+version in Tom Pittman's *The First Book of Tiny BASIC Programs* (copyright
+1981 Tom Pittman) and the 1984 D3-28 BASIC listing PDF (unverified license
+status). Their listing text and interface text are not copied into this
+repository; the historical note records provenance and copying restrictions.
+
 ## GNAT runtime in statically linked binaries
 
 The `kingdom_modern` and `euforia` projects, and the other statically linked
