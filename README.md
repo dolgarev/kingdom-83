@@ -62,6 +62,7 @@ compiler flags, static linking, direct GPRbuild usage, and test details.
 ## License
 
 This project is released under the MIT License; see [LICENSE](LICENSE).
+Provenance and third-party runtime notices are in [NOTICE.md](NOTICE.md).
 
 ## Historical context
 
