@@ -12,7 +12,7 @@ DOCKER_OPTS = --rm \
 DOCKER_RUN = $(DOCKER) run $(DOCKER_OPTS) $(IMAGE)
 
 .PHONY: image build build-83 build-83-plus build-modern \
-	run-83 run-83-plus run-modern shell clean
+	run-83 run-83-plus run-modern test shell clean
 
 image:
 	$(DOCKER) build -t $(IMAGE) .
@@ -40,8 +40,18 @@ run-83-plus: build-83-plus
 run-modern: build-modern
 	$(DOCKER) run -i $(DOCKER_OPTS) $(IMAGE) ./kingdom_modern/dest/kingdom-main
 
+test: build
+	mkdir -p tests/dest
+	$(DOCKER_RUN) sh -c ' \
+		gprbuild -P tests/unit_plus.gpr && \
+		gprbuild -P tests/unit_modern.gpr && \
+		gprbuild -P tests/conformance.gpr && \
+		./tests/dest/unit_plus && \
+		./tests/dest/unit_modern && \
+		./tests/dest/conformance'
+
 shell: image
 	$(DOCKER) run -it $(DOCKER_OPTS) $(IMAGE) bash
 
 clean:
-	rm -rf kingdom_83/dest kingdom_83_plus/dest kingdom_modern/dest
+	rm -rf kingdom_83/dest kingdom_83_plus/dest kingdom_modern/dest tests/dest

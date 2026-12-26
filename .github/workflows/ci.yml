@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [dev, main]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Docker toolchain image
+        run: make image
+
+      - name: Build all three implementations
+        run: make build
+
+      - name: Run conformance tests
+        run: make test
