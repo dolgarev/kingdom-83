@@ -1,0 +1,76 @@
+KINGDOM OF EUPHORIA
+An independent Ada 2022 implementation of the 1998 game by Ponpa Dmitriy.
+Version 1.2 - Ada edition
+
+
+Main menu:
+  1. New game
+  2. Help
+  3. Exit
+Choice (1..3): Invalid value. Please enter an integer in 1..3.
+Choice (1..3): Invalid value. Please enter an integer in 1..3.
+Choice (1..3): Invalid value. Please enter an integer in 1..3.
+Choice (1..3): 
+Kingdom of Euphoria - Help
+Each year you rule for up to 50 years. Your people need 3 t of grain per person per year.
+You may buy and sell gold, land, grain, peasants, and guards at the exchange.
+You may send a caravan for six times its investment, but bandits may raid it.
+Donations build temples worth 200 points each. Guard pay is 10 per guard plus 10 for the chief.
+Marriage, royal requests, illness, inheritance, and war may affect your reign.
+Feed everyone well: under 70% may cause revolt, and under 40% guarantees it.
+Final score combines money, gold, land, grain, peasants, guards, temples, and years ruled.
+
+
+Main menu:
+  1. New game
+  2. Help
+  3. Exit
+Choice (1..3): Invalid value. Please enter an integer in 1..3.
+Choice (1..3): New game. Seed: 12345
+Year 1 status:
+  Money:    10000 rubles
+  Gold:     0 kg
+  Land:     100 ha
+  Grain:    1000 t
+  Peasants: 100
+  Guards:   100
+An international crisis blocks trade this year.
+Declare war on a neighbor? (y/n): Please answer yes or no.
+Declare war on a neighbor? (y/n): You received an inheritance:
+  Gained Money: 1400
+  Gained Land: 62
+  Gained Grain: 920
+  Gained Peasants: 80
+  Gained Guards: 39
+Distribute grain manually? (y/n): Please answer yes or no.
+Distribute grain manually? (y/n): Automatic allocation: food 957 t, seed 162 t, grain left 801 t.
+The people are well fed.
+Continue to the next year? (y/n): Please answer yes or no.
+Continue to the next year? (y/n): 
+=== Final report ===
+Ending: retired after 1 years.
+Final resources:
+  Money:    9400 rubles
+  Gold:     0 kg
+  Land:     162 ha
+  Grain:    2259 t
+  Peasants: 194
+  Guards:   139
+Score breakdown:
+  Money: 9
+  Gold: 0
+  Land: 32
+  Grain: 22
+  Peasants: 9
+  Guards: 13
+  Temples: 0
+  Years: 10
+Total score: 95
+Rating 1: Better suited to herding geese than ruling peasants.
+
+
+Main menu:
+  1. New game
+  2. Help
+  3. Exit
+Choice (1..3): Goodbye.

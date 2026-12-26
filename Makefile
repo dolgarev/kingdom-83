@@ -54,10 +54,12 @@ test: build
 		gprbuild -P tests/unit_modern.gpr && \
 		gprbuild -P tests/conformance.gpr && \
 		gprbuild -P euforia/tests/unit_euforia.gpr && \
+		gprbuild -P euforia/tests/conformance_euforia.gpr && \
 		./tests/dest/unit_plus && \
 		./tests/dest/unit_modern && \
 		./tests/dest/conformance && \
-		./euforia/tests/dest/unit_euforia'
+		./euforia/tests/dest/unit_euforia && \
+		./euforia/tests/dest/conformance_euforia'
 
 shell: image
 	$(DOCKER) run -it $(DOCKER_OPTS) $(IMAGE) bash

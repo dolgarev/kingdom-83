@@ -1,0 +1,1453 @@
+KINGDOM OF EUPHORIA
+An independent Ada 2022 implementation of the 1998 game by Ponpa Dmitriy.
+Version 1.2 - Ada edition
+
+
+Main menu:
+  1. New game
+  2. Help
+  3. Exit
+Choice (1..3): New game. Seed: 12345
+Year 1 status:
+  Money:    10000 rubles
+  Gold:     0 kg
+  Land:     100 ha
+  Grain:    1000 t
+  Peasants: 100
+  Guards:   100
+An international crisis blocks trade this year.
+Declare war on a neighbor? (y/n): You received an inheritance:
+  Gained Money: 1400
+  Gained Land: 62
+  Gained Grain: 920
+  Gained Peasants: 80
+  Gained Guards: 39
+Distribute grain manually? (y/n): Automatic allocation: food 957 t, seed 162 t, grain left 801 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..9400): A ball with no expense? The court is not amused.
+Year 2 status:
+  Money:    9400 rubles
+  Gold:     0 kg
+  Land:     162 ha
+  Grain:    2259 t
+  Peasants: 194
+  Guards:   139
+Vizier report for the previous year:
+  Guard salary paid: 1400
+  Harvest: yield 9 t/ha, total 1458 t
+  Births: 16 peasants
+  Peasants fled: 2
+  Vizier stole: 600 rubles
+An international crisis blocks trade this year.
+Distribute grain manually? (y/n): Automatic allocation: food 999 t, seed 162 t, grain left 1098 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..8000): A ball with no expense? The court is not amused.
+Year 3 status:
+  Money:    8000 rubles
+  Gold:     0 kg
+  Land:     162 ha
+  Grain:    2556 t
+  Peasants: 216
+  Guards:   139
+Vizier report for the previous year:
+  Guard salary paid: 1400
+  Harvest: yield 9 t/ha, total 1458 t
+  Births: 28 peasants
+  Peasants fled: 6
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1220 rubles, owned 0
+  2. land: price 242 rubles, owned 162
+  3. grain: price 7 rubles, owned 2556
+  4. peasants: price 60 rubles, owned 216
+  5. guards: price 119 rubles, owned 139
+  6. Leave the exchange
+Select a commodity (1..6): The metropolitan asks for a donation to the temple.
+Donation (0..8000): The metropolitan thanks you for the modest donation.
+Distribute grain manually? (y/n): Automatic allocation: food 1065 t, seed 162 t, grain left 1329 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..6600): A ball with no expense? The court is not amused.
+Year 4 status:
+  Money:    6600 rubles
+  Gold:     0 kg
+  Land:     162 ha
+  Grain:    2139 t
+  Peasants: 199
+  Guards:   139
+Vizier report for the previous year:
+  Guard salary paid: 1400
+  Harvest: yield 5 t/ha, total 810 t
+  Births: 21 peasants
+  Peasants fled: 38
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1040 rubles, owned 0
+  2. land: price 182 rubles, owned 162
+  3. grain: price 10 rubles, owned 2139
+  4. peasants: price 40 rubles, owned 199
+  5. guards: price 101 rubles, owned 139
+  6. Leave the exchange
+Select a commodity (1..6): Send a caravan for six times the investment? (y/n): Declare war on a neighbor? (y/n): Distribute grain manually? (y/n): Automatic allocation: food 1014 t, seed 162 t, grain left 963 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..5200): A ball with no expense? The court is not amused.
+Year 5 status:
+  Money:    5200 rubles
+  Gold:     0 kg
+  Land:     162 ha
+  Grain:    2056 t
+  Peasants: 189
+  Guards:   139
+Vizier report for the previous year:
+  Guard salary paid: 1400
+  Harvest: yield 7 t/ha, total 1134 t
+  Rats ate: 41 t of grain
+  Births: 10 peasants
+  Peasants fled: 20
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 860 rubles, owned 0
+  2. land: price 172 rubles, owned 162
+  3. grain: price 9 rubles, owned 2056
+  4. peasants: price 38 rubles, owned 189
+  5. guards: price 111 rubles, owned 139
+  6. Leave the exchange
+Select a commodity (1..6): Declare war on a neighbor? (y/n): Distribute grain manually? (y/n): Automatic allocation: food 984 t, seed 162 t, grain left 910 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..3800): A ball with no expense? The court is not amused.
+Year 6 status:
+  Money:    3800 rubles
+  Gold:     0 kg
+  Land:     162 ha
+  Grain:    2692 t
+  Peasants: 198
+  Guards:   139
+Vizier report for the previous year:
+  Guard salary paid: 1400
+  Harvest: yield 11 t/ha, total 1782 t
+  Births: 22 peasants
+  Peasants fled: 13
+An international crisis blocks trade this year.
+Distribute grain manually? (y/n): Automatic allocation: food 1011 t, seed 162 t, grain left 1519 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..2160): A ball with no expense? The court is not amused.
+Year 7 status:
+  Money:    2160 rubles
+  Gold:     0 kg
+  Land:     162 ha
+  Grain:    2739 t
+  Peasants: 183
+  Guards:   139
+Vizier report for the previous year:
+  Guard salary paid: 1400
+  Harvest: yield 9 t/ha, total 1458 t
+  Rats ate: 238 t of grain
+  Births: 10 peasants
+  Peasants fled: 25
+  Vizier stole: 240 rubles
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 970 rubles, owned 0
+  2. land: price 216 rubles, owned 162
+  3. grain: price 7 rubles, owned 2739
+  4. peasants: price 54 rubles, owned 183
+  5. guards: price 77 rubles, owned 139
+  6. Leave the exchange
+Select a commodity (1..6): Distribute grain manually? (y/n): Automatic allocation: food 966 t, seed 162 t, grain left 1611 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..760): A ball with no expense? The court is not amused.
+Year 8 status:
+  Money:    760 rubles
+  Gold:     0 kg
+  Land:     162 ha
+  Grain:    3393 t
+  Peasants: 185
+  Guards:   139
+Vizier report for the previous year:
+  Guard salary paid: 1400
+  Harvest: yield 11 t/ha, total 1782 t
+  Births: 10 peasants
+  Peasants fled: 8
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1140 rubles, owned 0
+  2. land: price 152 rubles, owned 162
+  3. grain: price 9 rubles, owned 3393
+  4. peasants: price 56 rubles, owned 185
+  5. guards: price 111 rubles, owned 139
+  6. Leave the exchange
+Select a commodity (1..6): Declare war on a neighbor? (y/n): The vizier was caught and 789 rubles were recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 972 t, seed 162 t, grain left 2259 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..149): A ball with no expense? The court is not amused.
+Year 9 status:
+  Money:    149 rubles
+  Gold:     0 kg
+  Land:     162 ha
+  Grain:    4041 t
+  Peasants: 193
+  Guards:   139
+Vizier report for the previous year:
+  Guard salary paid: 1400
+  Harvest: yield 11 t/ha, total 1782 t
+  Births: 14 peasants
+  Peasants fled: 6
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1190 rubles, owned 0
+  2. land: price 202 rubles, owned 162
+  3. grain: price 10 rubles, owned 4041
+  4. peasants: price 60 rubles, owned 193
+  5. guards: price 120 rubles, owned 139
+  6. Leave the exchange
+Select a commodity (1..6): Send a caravan for six times the investment? (y/n): Distribute grain manually? (y/n): Automatic allocation: food 996 t, seed 162 t, grain left 2883 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 10 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     162 ha
+  Grain:    4341 t
+  Peasants: 206
+  Guards:   127
+Vizier report for the previous year:
+  Guard salary paid: 149
+  Harvest: yield 9 t/ha, total 1458 t
+  Births: 13 peasants
+  Guards deserted: 12
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1110 rubles, owned 0
+  2. land: price 156 rubles, owned 162
+  3. grain: price 11 rubles, owned 4341
+  4. peasants: price 52 rubles, owned 206
+  5. guards: price 102 rubles, owned 127
+  6. Leave the exchange
+Select a commodity (1..6): Send a caravan for six times the investment? (y/n): The metropolitan asks for a donation to the temple.
+Donation (0..0): The metropolitan thanks you for the modest donation.
+Declare war on a neighbor? (y/n): A neighboring ruler proposes marriage to his daughter.
+The dowry includes:
+  Land: 61
+  Grain: 2474
+  Peasants: 80
+  Guards: 113
+Accept the marriage? (y/n): You accepted; the wedding cost 0 rubles.
+The queen asks for a new dress.
+Admit the messenger? (y/n): The request costs 0 rubles.
+Pay for the request? (y/n): You refused the request.
+Distribute grain manually? (y/n): Automatic allocation: food 1578 t, seed 223 t, grain left 5014 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 11 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     223 ha
+  Grain:    5683 t
+  Peasants: 258
+  Guards:   216
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 3 t/ha, total 669 t
+  Births: 27 peasants
+  Peasants fled: 55
+  Guards deserted: 24
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1030 rubles, owned 0
+  2. land: price 174 rubles, owned 223
+  3. grain: price 9 rubles, owned 5683
+  4. peasants: price 53 rubles, owned 258
+  5. guards: price 115 rubles, owned 216
+  6. Leave the exchange
+Select a commodity (1..6): Declare war on a neighbor? (y/n): The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 1422 t, seed 223 t, grain left 4038 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 12 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     223 ha
+  Grain:    5599 t
+  Peasants: 267
+  Guards:   184
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 7 t/ha, total 1561 t
+  Births: 19 peasants
+  Peasants fled: 10
+  Guards deserted: 32
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1010 rubles, owned 0
+  2. land: price 218 rubles, owned 223
+  3. grain: price 11 rubles, owned 5599
+  4. peasants: price 41 rubles, owned 267
+  5. guards: price 103 rubles, owned 184
+  6. Leave the exchange
+Select a commodity (1..6): Send a caravan for six times the investment? (y/n): You received an inheritance:
+  Gained Land: 57
+  Gained Grain: 2967
+  Gained Peasants: 192
+  Gained Guards: 25
+The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 2004 t, seed 280 t, grain left 6282 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 13 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     280 ha
+  Grain:    8242 t
+  Peasants: 434
+  Guards:   197
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 7 t/ha, total 1960 t
+  Births: 32 peasants
+  Peasants fled: 57
+  Guards deserted: 12
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1010 rubles, owned 0
+  2. land: price 218 rubles, owned 280
+  3. grain: price 10 rubles, owned 8242
+  4. peasants: price 40 rubles, owned 434
+  5. guards: price 110 rubles, owned 197
+  6. Leave the exchange
+Select a commodity (1..6): The metropolitan asks for a donation to the temple.
+Donation (0..0): The metropolitan thanks you for the modest donation.
+A son was born! The banquet cost 0 rubles.
+The queen asks for a new dress.
+Admit the messenger? (y/n): The request costs 0 rubles.
+Pay for the request? (y/n): You refused the request.
+Distribute grain manually? (y/n): Automatic allocation: food 1893 t, seed 280 t, grain left 6069 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 14 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     280 ha
+  Grain:    9149 t
+  Peasants: 321
+  Guards:   168
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 11 t/ha, total 3080 t
+  Births: 18 peasants
+  Peasants fled: 131
+  Guards deserted: 29
+An international crisis blocks trade this year.
+The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 1467 t, seed 280 t, grain left 7402 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 15 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     280 ha
+  Grain:    8242 t
+  Peasants: 310
+  Guards:   152
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 3 t/ha, total 840 t
+  Births: 17 peasants
+  Peasants fled: 28
+  Guards deserted: 16
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1120 rubles, owned 0
+  2. land: price 194 rubles, owned 280
+  3. grain: price 11 rubles, owned 8242
+  4. peasants: price 47 rubles, owned 310
+  5. guards: price 95 rubles, owned 152
+  6. Leave the exchange
+Select a commodity (1..6): Declare war on a neighbor? (y/n): Admit the messenger? (y/n): The queen died; the funeral cost 0 rubles.
+Distribute grain manually? (y/n): Automatic allocation: food 1386 t, seed 280 t, grain left 6576 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 16 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     280 ha
+  Grain:    8536 t
+  Peasants: 338
+  Guards:   136
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 7 t/ha, total 1960 t
+  Births: 30 peasants
+  Peasants fled: 2
+  Guards deserted: 16
+An international crisis blocks trade this year.
+Send a caravan for six times the investment? (y/n): The metropolitan asks for a donation to the temple.
+Donation (0..0): The metropolitan thanks you for the modest donation.
+Distribute grain manually? (y/n): Automatic allocation: food 1422 t, seed 280 t, grain left 6834 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 17 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     280 ha
+  Grain:    8794 t
+  Peasants: 334
+  Guards:   128
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 7 t/ha, total 1960 t
+  Births: 21 peasants
+  Peasants fled: 25
+  Guards deserted: 8
+An international crisis blocks trade this year.
+Distribute grain manually? (y/n): Automatic allocation: food 1386 t, seed 280 t, grain left 7128 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 18 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     280 ha
+  Grain:    9648 t
+  Peasants: 297
+  Guards:   112
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 9 t/ha, total 2520 t
+  Births: 16 peasants
+  Peasants fled: 53
+  Guards deserted: 16
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 950 rubles, owned 0
+  2. land: price 238 rubles, owned 280
+  3. grain: price 7 rubles, owned 9648
+  4. peasants: price 45 rubles, owned 297
+  5. guards: price 99 rubles, owned 112
+  6. Leave the exchange
+Select a commodity (1..6): The metropolitan asks for a donation to the temple.
+Donation (0..0): The metropolitan thanks you for the modest donation.
+Distribute grain manually? (y/n): Automatic allocation: food 1227 t, seed 280 t, grain left 8141 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 19 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     280 ha
+  Grain:    8981 t
+  Peasants: 324
+  Guards:   101
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 3 t/ha, total 840 t
+  Births: 39 peasants
+  Peasants fled: 12
+  Guards deserted: 11
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1150 rubles, owned 0
+  2. land: price 206 rubles, owned 280
+  3. grain: price 11 rubles, owned 8981
+  4. peasants: price 56 rubles, owned 324
+  5. guards: price 118 rubles, owned 101
+  6. Leave the exchange
+Select a commodity (1..6): Send a caravan for six times the investment? (y/n): A neighboring ruler proposes marriage to his daughter.
+The dowry includes:
+  Land: 249
+  Grain: 8711
+  Peasants: 119
+  Guards: 38
+Accept the marriage? (y/n): You accepted; the wedding cost 0 rubles.
+Admit the messenger? (y/n): The queen died; the funeral cost 0 rubles.
+Distribute grain manually? (y/n): Automatic allocation: food 1746 t, seed 443 t, grain left 15503 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 20 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     529 ha
+  Grain:    19490 t
+  Peasants: 482
+  Guards:   123
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 9 t/ha, total 3987 t
+  Births: 39 peasants
+  Guards deserted: 16
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 960 rubles, owned 0
+  2. land: price 190 rubles, owned 529
+  3. grain: price 7 rubles, owned 19490
+  4. peasants: price 60 rubles, owned 482
+  5. guards: price 103 rubles, owned 123
+  6. Leave the exchange
+Select a commodity (1..6): Send a caravan for six times the investment? (y/n): Declare war on a neighbor? (y/n): Distribute grain manually? (y/n): Automatic allocation: food 1815 t, seed 482 t, grain left 17193 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 21 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     529 ha
+  Grain:    22495 t
+  Peasants: 544
+  Guards:   114
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 11 t/ha, total 5302 t
+  Births: 62 peasants
+  Guards deserted: 9
+An international crisis blocks trade this year.
+Declare war on a neighbor? (y/n): Distribute grain manually? (y/n): Automatic allocation: food 1974 t, seed 529 t, grain left 19992 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 22 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     529 ha
+  Grain:    25811 t
+  Peasants: 601
+  Guards:   103
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 11 t/ha, total 5819 t
+  Births: 59 peasants
+  Peasants fled: 2
+  Guards deserted: 11
+An international crisis blocks trade this year.
+The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 2112 t, seed 529 t, grain left 23170 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 23 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     529 ha
+  Grain:    22718 t
+  Peasants: 670
+  Guards:   95
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 5 t/ha, total 2645 t
+  Rats ate: 3097 t of grain
+  Births: 87 peasants
+  Peasants fled: 18
+  Guards deserted: 8
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 910 rubles, owned 0
+  2. land: price 210 rubles, owned 529
+  3. grain: price 7 rubles, owned 22718
+  4. peasants: price 50 rubles, owned 670
+  5. guards: price 113 rubles, owned 95
+  6. Leave the exchange
+Select a commodity (1..6): Send a caravan for six times the investment? (y/n): A neighboring ruler proposes marriage to his daughter.
+The dowry includes:
+  Land: 169
+  Grain: 7042
+  Peasants: 281
+  Guards: 44
+Accept the marriage? (y/n): You accepted; the wedding cost 0 rubles.
+Distribute grain manually? (y/n): Automatic allocation: food 3270 t, seed 698 t, grain left 25792 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 24 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     698 ha
+  Grain:    30678 t
+  Peasants: 1018
+  Guards:   124
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 7 t/ha, total 4886 t
+  Births: 132 peasants
+  Peasants fled: 65
+  Guards deserted: 15
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1150 rubles, owned 0
+  2. land: price 214 rubles, owned 698
+  3. grain: price 10 rubles, owned 30678
+  4. peasants: price 61 rubles, owned 1018
+  5. guards: price 92 rubles, owned 124
+  6. Leave the exchange
+Select a commodity (1..6): The metropolitan asks for a donation to the temple.
+Donation (0..0): The metropolitan thanks you for the modest donation.
+Distribute grain manually? (y/n): Automatic allocation: food 3426 t, seed 698 t, grain left 26554 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 25 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     698 ha
+  Grain:    31440 t
+  Peasants: 1035
+  Guards:   113
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 7 t/ha, total 4886 t
+  Births: 85 peasants
+  Peasants fled: 68
+  Guards deserted: 11
+An international crisis blocks trade this year.
+The metropolitan asks for a donation to the temple.
+Donation (0..0): The metropolitan thanks you for the modest donation.
+Admit the messenger? (y/n): The queen died; the funeral cost 0 rubles.
+The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 3444 t, seed 698 t, grain left 27298 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 26 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     698 ha
+  Grain:    29610 t
+  Peasants: 1140
+  Guards:   102
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 7 t/ha, total 4886 t
+  Rats ate: 2574 t of grain
+  Births: 131 peasants
+  Peasants fled: 26
+  Guards deserted: 11
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 750 rubles, owned 0
+  2. land: price 160 rubles, owned 698
+  3. grain: price 8 rubles, owned 29610
+  4. peasants: price 53 rubles, owned 1140
+  5. guards: price 78 rubles, owned 102
+  6. Leave the exchange
+Select a commodity (1..6): Send a caravan for six times the investment? (y/n): You received an inheritance:
+  Gained Land: 635
+  Gained Grain: 17173
+  Gained Peasants: 239
+  Gained Guards: 28
+The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 4527 t, seed 1333 t, grain left 40923 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 27 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     1333 ha
+  Grain:    55586 t
+  Peasants: 1508
+  Guards:   121
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 11 t/ha, total 14663 t
+  Births: 161 peasants
+  Peasants fled: 32
+  Guards deserted: 9
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1100 rubles, owned 0
+  2. land: price 244 rubles, owned 1333
+  3. grain: price 9 rubles, owned 55586
+  4. peasants: price 53 rubles, owned 1508
+  5. guards: price 83 rubles, owned 121
+  6. Leave the exchange
+Select a commodity (1..6): Distribute grain manually? (y/n): Automatic allocation: food 4887 t, seed 1333 t, grain left 49366 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 28 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     1333 ha
+  Grain:    53365 t
+  Peasants: 1700
+  Guards:   109
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 3 t/ha, total 3999 t
+  Births: 221 peasants
+  Peasants fled: 29
+  Guards deserted: 12
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1230 rubles, owned 0
+  2. land: price 170 rubles, owned 1333
+  3. grain: price 7 rubles, owned 53365
+  4. peasants: price 44 rubles, owned 1700
+  5. guards: price 97 rubles, owned 109
+  6. Leave the exchange
+Select a commodity (1..6): The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 5427 t, seed 1333 t, grain left 46605 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 29 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     1333 ha
+  Grain:    61268 t
+  Peasants: 1816
+  Guards:   94
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 11 t/ha, total 14663 t
+  Births: 194 peasants
+  Peasants fled: 78
+  Guards deserted: 15
+An international crisis blocks trade this year.
+You received an inheritance:
+  Gained Land: 946
+  Gained Grain: 47789
+  Gained Peasants: 1652
+  Gained Guards: 15
+The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 10731 t, seed 2279 t, grain left 96047 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 30 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     2279 ha
+  Grain:    96698 t
+  Peasants: 3606
+  Guards:   93
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 5 t/ha, total 11395 t
+  Rats ate: 10744 t of grain
+  Births: 442 peasants
+  Peasants fled: 304
+  Guards deserted: 16
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1110 rubles, owned 0
+  2. land: price 178 rubles, owned 2279
+  3. grain: price 9 rubles, owned 96698
+  4. peasants: price 50 rubles, owned 3606
+  5. guards: price 115 rubles, owned 93
+  6. Leave the exchange
+Select a commodity (1..6): The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 11097 t, seed 2279 t, grain left 83322 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 31 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     2279 ha
+  Grain:    94717 t
+  Peasants: 3431
+  Guards:   87
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 5 t/ha, total 11395 t
+  Births: 340 peasants
+  Peasants fled: 515
+  Guards deserted: 6
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 890 rubles, owned 0
+  2. land: price 242 rubles, owned 2279
+  3. grain: price 8 rubles, owned 94717
+  4. peasants: price 51 rubles, owned 3431
+  5. guards: price 108 rubles, owned 87
+  6. Leave the exchange
+Select a commodity (1..6): Send a caravan for six times the investment? (y/n): Enemy forces attack the kingdom.
+War! Enemy strength is estimated at 4958 (your guards: 87).
+Mobilize peasants? (y/n): Mobilized peasants: 3019
+Hire mercenaries for 100 rubles each? (y/n): Number of mercenaries (0..0): Hired mercenaries: 0
+Enemy strength: 6553; your strength: 3106
+You lost the war.
+  Lost Land: 1982
+  Lost Grain: 29362
+  Lost Peasants: 2127
+  Lost Guards: 85
+A neighboring ruler proposes marriage to his daughter.
+The dowry includes:
+  Land: 273
+  Grain: 60126
+  Peasants: 221
+  Guards: 1
+Accept the marriage? (y/n): You accepted; the wedding cost 0 rubles.
+Distribute grain manually? (y/n): Automatic allocation: food 4584 t, seed 570 t, grain left 120327 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 32 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     570 ha
+  Grain:    126597 t
+  Peasants: 884
+  Guards:   3
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 11 t/ha, total 6270 t
+  Births: 57 peasants
+  Peasants fled: 698
+  Guards deserted: 0
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1080 rubles, owned 0
+  2. land: price 190 rubles, owned 570
+  3. grain: price 7 rubles, owned 126597
+  4. peasants: price 56 rubles, owned 884
+  5. guards: price 92 rubles, owned 3
+  6. Leave the exchange
+Select a commodity (1..6): Enemy forces attack the kingdom.
+War! Enemy strength is estimated at 1072 (your guards: 3).
+Mobilize peasants? (y/n): Mobilized peasants: 530
+Hire mercenaries for 100 rubles each? (y/n): Number of mercenaries (0..0): Hired mercenaries: 0
+Enemy strength: 1215; your strength: 533
+You lost the war.
+  Lost Land: 547
+  Lost Grain: 73426
+  Lost Peasants: 565
+  Lost Guards: 2
+A son was born! The banquet cost 0 rubles.
+Distribute grain manually? (y/n): Automatic allocation: food 960 t, seed 23 t, grain left 52188 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 33 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     23 ha
+  Grain:    52257 t
+  Peasants: 134
+  Guards:   1
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 3 t/ha, total 69 t
+  Births: 7 peasants
+  Peasants fled: 192
+  Guards deserted: 0
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 850 rubles, owned 0
+  2. land: price 202 rubles, owned 23
+  3. grain: price 9 rubles, owned 52257
+  4. peasants: price 57 rubles, owned 134
+  5. guards: price 98 rubles, owned 1
+  6. Leave the exchange
+Select a commodity (1..6): Enemy forces attack the kingdom.
+War! Enemy strength is estimated at 233 (your guards: 1).
+Mobilize peasants? (y/n): Mobilized peasants: 99
+Hire mercenaries for 100 rubles each? (y/n): Number of mercenaries (0..0): Hired mercenaries: 0
+Enemy strength: 247; your strength: 100
+You lost the war.
+  Lost Land: 8
+  Lost Grain: 29786
+  Lost Peasants: 26
+A son was born! The banquet cost 0 rubles.
+The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 327 t, seed 15 t, grain left 22129 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 34 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     15 ha
+  Grain:    20428 t
+  Peasants: 69
+  Guards:   1
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 5 t/ha, total 75 t
+  Rats ate: 1776 t of grain
+  Births: 6 peasants
+  Peasants fled: 45
+  Guards deserted: 0
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1140 rubles, owned 0
+  2. land: price 184 rubles, owned 15
+  3. grain: price 7 rubles, owned 20428
+  4. peasants: price 41 rubles, owned 69
+  5. guards: price 92 rubles, owned 1
+  6. Leave the exchange
+Select a commodity (1..6): Enemy forces attack the kingdom.
+War! Enemy strength is estimated at 27 (your guards: 1).
+Mobilize peasants? (y/n): Mobilized peasants: 38
+Hire mercenaries for 100 rubles each? (y/n): Number of mercenaries (0..0): Hired mercenaries: 0
+Enemy strength: 22; your strength: 39
+You won the war!
+  Gained Land: 6
+  Gained Grain: 4085
+  Gained Peasants: 60
+The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 390 t, seed 21 t, grain left 24102 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 35 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     21 ha
+  Grain:    24165 t
+  Peasants: 108
+  Guards:   1
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 3 t/ha, total 63 t
+  Births: 9 peasants
+  Peasants fled: 30
+  Guards deserted: 0
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1150 rubles, owned 0
+  2. land: price 164 rubles, owned 21
+  3. grain: price 9 rubles, owned 24165
+  4. peasants: price 37 rubles, owned 108
+  5. guards: price 91 rubles, owned 1
+  6. Leave the exchange
+Select a commodity (1..6): Send a caravan for six times the investment? (y/n): Distribute grain manually? (y/n): Automatic allocation: food 327 t, seed 21 t, grain left 23817 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 36 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     21 ha
+  Grain:    23922 t
+  Peasants: 89
+  Guards:   1
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 5 t/ha, total 105 t
+  Births: 5 peasants
+  Peasants fled: 24
+  Guards deserted: 0
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 770 rubles, owned 0
+  2. land: price 164 rubles, owned 21
+  3. grain: price 10 rubles, owned 23922
+  4. peasants: price 54 rubles, owned 89
+  5. guards: price 115 rubles, owned 1
+  6. Leave the exchange
+Select a commodity (1..6): Send a caravan for six times the investment? (y/n): Enemy forces attack the kingdom.
+War! Enemy strength is estimated at 7 (your guards: 1).
+Mobilize peasants? (y/n): Mobilized peasants: 84
+Hire mercenaries for 100 rubles each? (y/n): Number of mercenaries (0..0): Hired mercenaries: 0
+Enemy strength: 9; your strength: 85
+You won the war!
+  Gained Land: 9
+  Gained Grain: 21290
+  Gained Peasants: 16
+Admit the messenger? (y/n): The queen died; the funeral cost 0 rubles.
+Distribute grain manually? (y/n): Automatic allocation: food 318 t, seed 30 t, grain left 44864 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 37 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     30 ha
+  Grain:    44954 t
+  Peasants: 115
+  Guards:   1
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 3 t/ha, total 90 t
+  Births: 10 peasants
+  Guards deserted: 0
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1140 rubles, owned 0
+  2. land: price 208 rubles, owned 30
+  3. grain: price 11 rubles, owned 44954
+  4. peasants: price 60 rubles, owned 115
+  5. guards: price 97 rubles, owned 1
+  6. Leave the exchange
+Select a commodity (1..6): Send a caravan for six times the investment? (y/n): Enemy forces attack the kingdom.
+War! Enemy strength is estimated at 97 (your guards: 1).
+Mobilize peasants? (y/n): Mobilized peasants: 96
+Hire mercenaries for 100 rubles each? (y/n): Number of mercenaries (0..0): Hired mercenaries: 0
+Enemy strength: 86; your strength: 97
+You lost the war.
+  Lost Land: 15
+  Lost Grain: 5844
+  Lost Peasants: 55
+The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 183 t, seed 15 t, grain left 38912 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 38 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     15 ha
+  Grain:    38987 t
+  Peasants: 20
+  Guards:   1
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 5 t/ha, total 75 t
+  Births: 2 peasants
+  Peasants fled: 42
+  Guards deserted: 0
+An international crisis blocks trade this year.
+Enemy forces attack the kingdom.
+War! Enemy strength is estimated at 22 (your guards: 1).
+Mobilize peasants? (y/n): Mobilized peasants: 14
+Hire mercenaries for 100 rubles each? (y/n): Number of mercenaries (0..0): Hired mercenaries: 0
+Enemy strength: 20; your strength: 15
+You won the war!
+  Gained Land: 11
+  Gained Grain: 24951
+  Gained Peasants: 8
+The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 87 t, seed 26 t, grain left 63825 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 39 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     26 ha
+  Grain:    64111 t
+  Peasants: 31
+  Guards:   1
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 11 t/ha, total 286 t
+  Births: 3 peasants
+  Guards deserted: 0
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1140 rubles, owned 0
+  2. land: price 216 rubles, owned 26
+  3. grain: price 8 rubles, owned 64111
+  4. peasants: price 55 rubles, owned 31
+  5. guards: price 111 rubles, owned 1
+  6. Leave the exchange
+Select a commodity (1..6): Send a caravan for six times the investment? (y/n): Enemy forces attack the kingdom.
+War! Enemy strength is estimated at 24 (your guards: 1).
+Mobilize peasants? (y/n): Mobilized peasants: 21
+Hire mercenaries for 100 rubles each? (y/n): Number of mercenaries (0..0): Hired mercenaries: 0
+Enemy strength: 20; your strength: 22
+You lost the war.
+  Lost Land: 7
+  Lost Grain: 22438
+  Lost Peasants: 21
+A neighboring ruler proposes marriage to his daughter.
+The dowry includes:
+  Land: 7
+  Grain: 41256
+  Peasants: 5
+Accept the marriage? (y/n): You accepted; the wedding cost 0 rubles.
+The queen asks for a ball.
+Admit the messenger? (y/n): The request costs 0 rubles.
+Pay for the request? (y/n): You refused the request.
+The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 48 t, seed 15 t, grain left 82866 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 40 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     26 ha
+  Grain:    83001 t
+  Peasants: 15
+  Guards:   1
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 9 t/ha, total 135 t
+  Guards deserted: 0
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 770 rubles, owned 0
+  2. land: price 192 rubles, owned 26
+  3. grain: price 7 rubles, owned 83001
+  4. peasants: price 58 rubles, owned 15
+  5. guards: price 93 rubles, owned 1
+  6. Leave the exchange
+Select a commodity (1..6): Send a caravan for six times the investment? (y/n): Enemy forces attack the kingdom.
+War! Enemy strength is estimated at 11 (your guards: 1).
+Mobilize peasants? (y/n): Mobilized peasants: 9
+Hire mercenaries for 100 rubles each? (y/n): Number of mercenaries (0..0): Hired mercenaries: 0
+Enemy strength: 11; your strength: 10
+You won the war!
+  Gained Land: 21
+  Gained Grain: 81340
+  Gained Peasants: 6
+The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 66 t, seed 21 t, grain left 164254 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 41 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     47 ha
+  Grain:    164317 t
+  Peasants: 22
+  Guards:   1
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 3 t/ha, total 63 t
+  Births: 1 peasants
+  Guards deserted: 0
+An international crisis blocks trade this year.
+The metropolitan asks for a donation to the temple.
+Donation (0..0): The metropolitan thanks you for the modest donation.
+Enemy forces attack the kingdom.
+War! Enemy strength is estimated at 9 (your guards: 1).
+Mobilize peasants? (y/n): Mobilized peasants: 15
+Hire mercenaries for 100 rubles each? (y/n): Number of mercenaries (0..0): Hired mercenaries: 0
+Enemy strength: 10; your strength: 16
+You won the war!
+  Gained Land: 8
+  Gained Grain: 37792
+  Gained Peasants: 19
+The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 126 t, seed 41 t, grain left 201942 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 42 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     55 ha
+  Grain:    202393 t
+  Peasants: 43
+  Guards:   1
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 11 t/ha, total 451 t
+  Births: 2 peasants
+  Guards deserted: 0
+An international crisis blocks trade this year.
+Enemy forces attack the kingdom.
+War! Enemy strength is estimated at 76 (your guards: 1).
+Mobilize peasants? (y/n): Mobilized peasants: 23
+Hire mercenaries for 100 rubles each? (y/n): Number of mercenaries (0..0): Hired mercenaries: 0
+Enemy strength: 86; your strength: 24
+You lost the war.
+  Lost Land: 6
+  Lost Grain: 82981
+  Lost Peasants: 33
+Distribute grain manually? (y/n): Automatic allocation: food 33 t, seed 10 t, grain left 119369 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 43 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     49 ha
+  Grain:    119459 t
+  Peasants: 11
+  Guards:   1
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 9 t/ha, total 90 t
+  Births: 1 peasants
+  Guards deserted: 0
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 940 rubles, owned 0
+  2. land: price 188 rubles, owned 49
+  3. grain: price 10 rubles, owned 119459
+  4. peasants: price 46 rubles, owned 11
+  5. guards: price 83 rubles, owned 1
+  6. Leave the exchange
+Select a commodity (1..6): Enemy forces attack the kingdom.
+War! Enemy strength is estimated at 0 (your guards: 1).
+Mobilize peasants? (y/n): Mobilized peasants: 7
+Hire mercenaries for 100 rubles each? (y/n): Number of mercenaries (0..0): Hired mercenaries: 0
+Enemy strength: 0; your strength: 8
+You won the war!
+  Gained Land: 24
+  Gained Grain: 21502
+  Gained Peasants: 10
+Admit the messenger? (y/n): The queen died; the funeral cost 0 rubles.
+The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 66 t, seed 21 t, grain left 140874 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 44 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     73 ha
+  Grain:    141063 t
+  Peasants: 23
+  Guards:   1
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 9 t/ha, total 189 t
+  Births: 2 peasants
+  Guards deserted: 0
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 860 rubles, owned 0
+  2. land: price 212 rubles, owned 73
+  3. grain: price 11 rubles, owned 141063
+  4. peasants: price 53 rubles, owned 23
+  5. guards: price 104 rubles, owned 1
+  6. Leave the exchange
+Select a commodity (1..6): Enemy forces attack the kingdom.
+War! Enemy strength is estimated at 24 (your guards: 1).
+Mobilize peasants? (y/n): Mobilized peasants: 16
+Hire mercenaries for 100 rubles each? (y/n): Number of mercenaries (0..0): Hired mercenaries: 0
+Enemy strength: 27; your strength: 17
+You won the war!
+  Gained Land: 66
+  Gained Grain: 38087
+  Gained Peasants: 12
+You received an inheritance:
+  Gained Land: 133
+  Gained Grain: 71660
+  Gained Peasants: 9
+The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 135 t, seed 44 t, grain left 250631 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 45 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     272 ha
+  Grain:    251027 t
+  Peasants: 47
+  Guards:   1
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 9 t/ha, total 396 t
+  Births: 3 peasants
+  Guards deserted: 0
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 900 rubles, owned 0
+  2. land: price 188 rubles, owned 272
+  3. grain: price 7 rubles, owned 251027
+  4. peasants: price 60 rubles, owned 47
+  5. guards: price 77 rubles, owned 1
+  6. Leave the exchange
+Select a commodity (1..6): Enemy forces attack the kingdom.
+War! Enemy strength is estimated at 4 (your guards: 1).
+Mobilize peasants? (y/n): Mobilized peasants: 34
+Hire mercenaries for 100 rubles each? (y/n): Number of mercenaries (0..0): Hired mercenaries: 0
+Enemy strength: 5; your strength: 35
+You won the war!
+  Gained Land: 38
+  Gained Grain: 135554
+  Gained Peasants: 4
+The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 156 t, seed 51 t, grain left 386374 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 46 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     310 ha
+  Grain:    386833 t
+  Peasants: 56
+  Guards:   1
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 9 t/ha, total 459 t
+  Births: 5 peasants
+  Guards deserted: 0
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1060 rubles, owned 0
+  2. land: price 230 rubles, owned 310
+  3. grain: price 10 rubles, owned 386833
+  4. peasants: price 46 rubles, owned 56
+  5. guards: price 109 rubles, owned 1
+  6. Leave the exchange
+Select a commodity (1..6): Enemy forces attack the kingdom.
+War! Enemy strength is estimated at 106 (your guards: 1).
+Mobilize peasants? (y/n): Mobilized peasants: 39
+Hire mercenaries for 100 rubles each? (y/n): Number of mercenaries (0..0): Hired mercenaries: 0
+Enemy strength: 85; your strength: 40
+You won the war!
+  Gained Land: 297
+  Gained Grain: 170206
+  Gained Peasants: 20
+Distribute grain manually? (y/n): Automatic allocation: food 231 t, seed 76 t, grain left 556732 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 47 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     607 ha
+  Grain:    557568 t
+  Peasants: 80
+  Guards:   1
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 11 t/ha, total 836 t
+  Births: 4 peasants
+  Guards deserted: 0
+Do you wish to trade? (y/n): The metropolitan asks for a donation to the temple.
+Donation (0..0): The metropolitan thanks you for the modest donation.
+Enemy forces attack the kingdom.
+War! Enemy strength is estimated at 45 (your guards: 1).
+Mobilize peasants? (y/n): Mobilized peasants: 56
+Hire mercenaries for 100 rubles each? (y/n): Number of mercenaries (0..0): Hired mercenaries: 0
+Enemy strength: 45; your strength: 57
+You lost the war.
+  Lost Land: 400
+  Lost Grain: 306662
+  Lost Peasants: 59
+The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 66 t, seed 21 t, grain left 250819 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 48 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     207 ha
+  Grain:    203351 t
+  Peasants: 23
+  Guards:   1
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 11 t/ha, total 231 t
+  Rats ate: 47699 t of grain
+  Births: 2 peasants
+  Guards deserted: 0
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1210 rubles, owned 0
+  2. land: price 200 rubles, owned 207
+  3. grain: price 10 rubles, owned 203351
+  4. peasants: price 39 rubles, owned 23
+  5. guards: price 118 rubles, owned 1
+  6. Leave the exchange
+Select a commodity (1..6): Enemy forces attack the kingdom.
+War! Enemy strength is estimated at 1 (your guards: 1).
+Mobilize peasants? (y/n): Mobilized peasants: 15
+Hire mercenaries for 100 rubles each? (y/n): Number of mercenaries (0..0): Hired mercenaries: 0
+Enemy strength: 1; your strength: 16
+You won the war!
+  Gained Land: 134
+  Gained Grain: 61005
+  Gained Peasants: 15
+Distribute grain manually? (y/n): Automatic allocation: food 117 t, seed 38 t, grain left 264201 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 49 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     341 ha
+  Grain:    264619 t
+  Peasants: 43
+  Guards:   1
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 11 t/ha, total 418 t
+  Births: 5 peasants
+  Guards deserted: 0
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 750 rubles, owned 0
+  2. land: price 164 rubles, owned 341
+  3. grain: price 9 rubles, owned 264619
+  4. peasants: price 41 rubles, owned 43
+  5. guards: price 104 rubles, owned 1
+  6. Leave the exchange
+Select a commodity (1..6): Send a caravan for six times the investment? (y/n): Enemy forces attack the kingdom.
+War! Enemy strength is estimated at 18 (your guards: 1).
+Mobilize peasants? (y/n): Mobilized peasants: 26
+Hire mercenaries for 100 rubles each? (y/n): Number of mercenaries (0..0): Hired mercenaries: 0
+Enemy strength: 23; your strength: 27
+You won the war!
+  Gained Land: 197
+  Gained Grain: 224926
+  Gained Peasants: 36
+The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king needs a shaman.
+The shaman asks 0 rubles and 0 kg of gold.
+Accept the shaman's treatment? (y/n): The king survived.
+Distribute grain manually? (y/n): Automatic allocation: food 240 t, seed 79 t, grain left 489226 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..0): A ball with no expense? The court is not amused.
+Year 50 status:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     538 ha
+  Grain:    470340 t
+  Peasants: 84
+  Guards:   1
+Vizier report for the previous year:
+  Guard salary paid: 0
+  Harvest: yield 9 t/ha, total 711 t
+  Rats ate: 19597 t of grain
+  Births: 5 peasants
+  Guards deserted: 0
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 940 rubles, owned 0
+  2. land: price 234 rubles, owned 538
+  3. grain: price 11 rubles, owned 470340
+  4. peasants: price 61 rubles, owned 84
+  5. guards: price 122 rubles, owned 1
+  6. Leave the exchange
+Select a commodity (1..6): Send a caravan for six times the investment? (y/n): Enemy forces attack the kingdom.
+War! Enemy strength is estimated at 56 (your guards: 1).
+Mobilize peasants? (y/n): Mobilized peasants: 46
+Hire mercenaries for 100 rubles each? (y/n): Number of mercenaries (0..0): Hired mercenaries: 0
+Enemy strength: 57; your strength: 47
+You won the war!
+  Gained Land: 118
+  Gained Grain: 380975
+  Gained Peasants: 10
+The king is ill.
+The healer asks 0 rubles.
+Pay the healer? (y/n): The king recovered.
+Distribute grain manually? (y/n): Automatic allocation: food 285 t, seed 94 t, grain left 850936 t.
+The people are well fed.
+
+=== Final report ===
+Ending: the 50-year term is complete.
+Final resources:
+  Money:    0 rubles
+  Gold:     0 kg
+  Land:     656 ha
+  Grain:    851970 t
+  Peasants: 102
+  Guards:   1
+Score breakdown:
+  Money: 0
+  Gold: 0
+  Land: 131
+  Grain: 8519
+  Peasants: 5
+  Guards: 0
+  Temples: 0
+  Years: 500
+Total score: 9155
+Rating 7: Impressive; a professional performance.
+
+
+Main menu:
+  1. New game
+  2. Help
+  3. Exit
+Choice (1..3): Goodbye.

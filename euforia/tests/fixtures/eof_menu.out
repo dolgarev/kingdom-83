@@ -1,0 +1,11 @@
+KINGDOM OF EUPHORIA
+An independent Ada 2022 implementation of the 1998 game by Ponpa Dmitriy.
+Version 1.2 - Ada edition
+
+
+Main menu:
+  1. New game
+  2. Help
+  3. Exit
+Choice (1..3): 
+End of input. Goodbye.

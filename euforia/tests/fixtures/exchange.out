@@ -1,0 +1,120 @@
+KINGDOM OF EUPHORIA
+An independent Ada 2022 implementation of the 1998 game by Ponpa Dmitriy.
+Version 1.2 - Ada edition
+
+
+Main menu:
+  1. New game
+  2. Help
+  3. Exit
+Choice (1..3): New game. Seed: 12345
+Year 1 status:
+  Money:    10000 rubles
+  Gold:     0 kg
+  Land:     100 ha
+  Grain:    1000 t
+  Peasants: 100
+  Guards:   100
+An international crisis blocks trade this year.
+Declare war on a neighbor? (y/n): You received an inheritance:
+  Gained Money: 1400
+  Gained Land: 62
+  Gained Grain: 920
+  Gained Peasants: 80
+  Gained Guards: 39
+Distribute grain manually? (y/n): Automatic allocation: food 957 t, seed 162 t, grain left 801 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..9400): The courtiers thank you for the ball.
+Year 2 status:
+  Money:    9300 rubles
+  Gold:     0 kg
+  Land:     162 ha
+  Grain:    2259 t
+  Peasants: 194
+  Guards:   139
+Vizier report for the previous year:
+  Guard salary paid: 1400
+  Harvest: yield 9 t/ha, total 1458 t
+  Births: 16 peasants
+  Peasants fled: 2
+  Vizier stole: 600 rubles
+An international crisis blocks trade this year.
+Distribute grain manually? (y/n): Automatic allocation: food 999 t, seed 162 t, grain left 1098 t.
+The people are well fed.
+Continue to the next year? (y/n): Hold a New Year ball? (y/n): Ball expense (0..7900): The courtiers thank you for the ball.
+Year 3 status:
+  Money:    7800 rubles
+  Gold:     0 kg
+  Land:     162 ha
+  Grain:    2556 t
+  Peasants: 216
+  Guards:   139
+Vizier report for the previous year:
+  Guard salary paid: 1400
+  Harvest: yield 9 t/ha, total 1458 t
+  Births: 28 peasants
+  Peasants fled: 6
+Do you wish to trade? (y/n): You enter the exchange.
+Exchange prices and holdings:
+  1. gold: price 1220 rubles, owned 0
+  2. land: price 242 rubles, owned 162
+  3. grain: price 7 rubles, owned 2556
+  4. peasants: price 60 rubles, owned 216
+  5. guards: price 119 rubles, owned 139
+  6. Leave the exchange
+Select a commodity (1..6): grain - price: 7 rubles, owned: 2556
+Action: 1 buy, 2 sell, 3 back (1..3): Quantity to buy (0..1114): Invalid value. Please enter an integer in 0..1114.
+Quantity to buy (0..1114): Invalid value. Please enter an integer in 0..1114.
+Quantity to buy (0..1114): Invalid value. Please enter an integer in 0..1114.
+Quantity to buy (0..1114): Bought 100 grain for 700 rubles.
+grain - price: 7 rubles, owned: 2656
+Action: 1 buy, 2 sell, 3 back (1..3): Exchange prices and holdings:
+  1. gold: price 1220 rubles, owned 0
+  2. land: price 242 rubles, owned 162
+  3. grain: price 7 rubles, owned 2656
+  4. peasants: price 60 rubles, owned 216
+  5. guards: price 119 rubles, owned 139
+  6. Leave the exchange
+Select a commodity (1..6): land - price: 242 rubles, owned: 162
+Action: 1 buy, 2 sell, 3 back (1..3): Quantity to sell (0..162): Invalid value. Please enter an integer in 0..162.
+Quantity to sell (0..162): Sold 5 land for 1210 rubles.
+land - price: 242 rubles, owned: 157
+Action: 1 buy, 2 sell, 3 back (1..3): Exchange prices and holdings:
+  1. gold: price 1220 rubles, owned 0
+  2. land: price 242 rubles, owned 157
+  3. grain: price 7 rubles, owned 2656
+  4. peasants: price 60 rubles, owned 216
+  5. guards: price 119 rubles, owned 139
+  6. Leave the exchange
+Select a commodity (1..6): The metropolitan asks for a donation to the temple.
+Donation (0..8310): The metropolitan thanks you for the modest donation.
+Distribute grain manually? (y/n): Automatic allocation: food 1065 t, seed 157 t, grain left 1434 t.
+The people are well fed.
+Continue to the next year? (y/n): 
+=== Final report ===
+Ending: retired after 3 years.
+Final resources:
+  Money:    6910 rubles
+  Gold:     0 kg
+  Land:     157 ha
+  Grain:    2219 t
+  Peasants: 196
+  Guards:   139
+Score breakdown:
+  Money: 6
+  Gold: 0
+  Land: 31
+  Grain: 22
+  Peasants: 9
+  Guards: 13
+  Temples: 0
+  Years: 30
+Total score: 111
+Rating 2: A beginner's result; at least you survived.
+
+
+Main menu:
+  1. New game
+  2. Help
+  3. Exit
+Choice (1..3): Goodbye.
