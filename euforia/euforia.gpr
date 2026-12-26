@@ -7,4 +7,12 @@ project Euforia is
    package Compiler is
       for Default_Switches ("Ada") use ("-gnat2022", "-gnatwa", "-gnata", "-O2");
    end Compiler;
+
+   package Binder is
+      for Default_Switches ("Ada") use ("-static");
+   end Binder;
+
+   package Linker is
+      for Default_Switches ("Ada") use ("-static");
+   end Linker;
 end Euforia;
