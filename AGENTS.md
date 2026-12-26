@@ -30,12 +30,13 @@ Rules:
 
 ## Project constraints
 
-- There are three independent implementations: `kingdom_83`, `kingdom_83_plus`, and `kingdom_modern`. Do not introduce shared Ada application code between them.
-- The authoritative rules are in `docs/hamurabi-basic.md`; the audit matrix is `docs/hamurabi-matrix.md`; conformance scenarios are implemented by `tests/conformance.adb` with fixtures in `tests/fixtures/`; unit tests live in `tests/kingdom_plus_tests.adb` and `tests/kingdom_modern_tests.adb`.
+- There are three independent Hamurabi implementations (`kingdom_83`, `kingdom_83_plus`, `kingdom_modern`) and one separate Euphoria implementation (`euforia`). Do not introduce shared Ada application code between any implementations.
+- The authoritative Hamurabi rules are in `docs/hamurabi-basic.md`; the audit matrix is `docs/hamurabi-matrix.md`; conformance scenarios are implemented by `tests/conformance.adb` with fixtures in `tests/fixtures/`; unit tests live in `tests/kingdom_plus_tests.adb` and `tests/kingdom_modern_tests.adb`.
+- The authoritative Euphoria rules are in `docs/euforia.md`; its code lives in `euforia/src/`; unit tests live in `euforia/tests/euforia_tests.adb`; conformance scenarios are implemented by `euforia/tests/conformance_euforia.adb` with fixtures in `euforia/tests/fixtures/`.
 - The single-file `kingdom_83` implementation is covered by scenario/golden tests; do not split it into packages just to add unit tests.
 - All repository content — source code, comments, tests, fixtures, documentation, and commit messages — must be written in English. Do not add Russian text.
 - Build and test through the Docker GNAT toolchain: `make build`, `make test` (requires Docker; no host GNAT installation is required).
-- Keep the three implementations behaviorally aligned with the normalized specification and ensure `make test` passes before closing implementation or infrastructure tasks.
+- Keep implementations behaviorally aligned with their normalized specifications and ensure `make test` passes before closing implementation or infrastructure tasks.
 
 ## Commit messages
 
