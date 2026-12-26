@@ -32,13 +32,13 @@ build-modern: image
 	$(DOCKER_RUN) gprbuild -P kingdom_modern/kingdom_modern.gpr
 
 run-83: build-83
-	$(DOCKER) run -i $(DOCKER_OPTS) $(IMAGE) ./kingdom_83/dest/kingdom
+	./kingdom_83/dest/kingdom
 
 run-83-plus: build-83-plus
-	$(DOCKER) run -i $(DOCKER_OPTS) $(IMAGE) ./kingdom_83_plus/dest/kingdom
+	./kingdom_83_plus/dest/kingdom
 
 run-modern: build-modern
-	$(DOCKER) run -i $(DOCKER_OPTS) $(IMAGE) ./kingdom_modern/dest/kingdom-main
+	./kingdom_modern/dest/kingdom-main
 
 test: build
 	mkdir -p tests/dest

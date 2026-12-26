@@ -74,6 +74,10 @@ Compiler flags:
 - Ada 83 implementations: `-gnat83 -gnatwa -O2`;
 - modern implementation: `-gnat2022 -gnatwa -gnata -O2`.
 
+All three GPR projects statically link their executables using `-static` in
+the `Binder` and `Linker` packages. The resulting binaries are self-contained
+and can run directly on the host without GNAT or `libgnat` installed.
+
 The modern `kingdom-logic` package uses `SPARK_Mode => On` with explicit
 pre/postconditions checked at runtime by `-gnata`. The Docker toolchain does
 not include `gnatprove`; the code is SPARK-oriented and runtime-contract
@@ -81,18 +85,26 @@ checked, not machine-proved.
 
 ## Using Docker (recommended)
 
-GNAT is not required on the host. Build and run everything through the
-provided Docker image:
+GNAT is not required on the host. Build through the provided Docker image;
+the resulting binaries are statically linked and run directly on the host:
 
 ```bash
 make image      # build the kingdom-83-gnat image
 make build      # build all three implementations
 make test       # build and run unit and conformance tests in Docker
-make run-83     # run the single-file Ada 83 version
+make run-83     # run the single-file Ada 83 version locally
 make run-83-plus
 make run-modern
 make shell      # interactive shell with GNAT and GPRbuild
 make clean      # remove local build output directories
+```
+
+You can also launch the built static binaries directly:
+
+```bash
+./kingdom_83/dest/kingdom
+./kingdom_83_plus/dest/kingdom
+./kingdom_modern/dest/kingdom-main
 ```
 
 The image is based on `debian:trixie-slim` and installs `gnat` and
