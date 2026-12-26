@@ -33,6 +33,18 @@ Contains a version of the game utilizing more modern Ada conventions and GNAT-st
 - `kingdom-main.adb`: Entry point for the modern version.
 - `kingdom-logic.ads / .adb`: Modern implementation of the core logic.
 
+### Using Docker (GNAT toolchain)
+
+If GNAT and GPRbuild are not installed locally, use the provided Docker image:
+
+```bash
+make image      # build the kingdom-83-gnat image
+make build      # build all three versions
+make run-83     # also: run-83-plus, run-modern
+make shell      # interactive shell with GNAT and GPRbuild
+make clean      # remove build output
+```
+
 ### Using GPRbuild (Recommended)
 
 To compile any of the versions, navigate to its directory and use `gprbuild`:

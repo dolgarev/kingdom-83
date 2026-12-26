@@ -1,0 +1,9 @@
+.git
+.beads
+.beads.gate.lock
+.crush
+**/dest
+**/obj
+*.ali
+*.o
+AGENTS.md
