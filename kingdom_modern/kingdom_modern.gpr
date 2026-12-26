@@ -5,6 +5,14 @@ project Kingdom_Modern is
    for Main use ("kingdom-main.adb");
 
    package Compiler is
-      for Default_Switches ("Ada") use ("-gnat2022", "-gnatwa");
+      for Default_Switches ("Ada") use ("-gnat2022", "-gnatwa", "-gnata", "-O2");
    end Compiler;
+
+   package Binder is
+      for Default_Switches ("Ada") use ("-static");
+   end Binder;
+
+   package Linker is
+      for Default_Switches ("Ada") use ("-static");
+   end Linker;
 end Kingdom_Modern;

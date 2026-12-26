@@ -5,6 +5,14 @@ project Kingdom_83_Plus is
    for Main use ("kingdom.adb");
 
    package Compiler is
-      for Default_Switches ("Ada") use ("-gnat83", "-gnatwa");
+      for Default_Switches ("Ada") use ("-gnat83", "-gnatwa", "-O2");
    end Compiler;
+
+   package Binder is
+      for Default_Switches ("Ada") use ("-static");
+   end Binder;
+
+   package Linker is
+      for Default_Switches ("Ada") use ("-static");
+   end Linker;
 end Kingdom_83_Plus;

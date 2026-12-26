@@ -1,0 +1,18 @@
+project Unit_Modern is
+   for Source_Dirs use (".", "../kingdom_modern/src");
+   for Source_Files use
+     ("kingdom_modern_tests.adb", "kingdom.ads", "kingdom-logic.ads",
+      "kingdom-logic.adb");
+   for Object_Dir use "dest/obj/unit_modern";
+   for Exec_Dir use "dest";
+   for Main use ("kingdom_modern_tests.adb");
+
+   package Builder is
+      for Executable ("kingdom_modern_tests.adb") use "unit_modern";
+   end Builder;
+
+   package Compiler is
+      for Default_Switches ("Ada") use
+        ("-gnat2022", "-gnatwa", "-gnata", "-O2");
+   end Compiler;
+end Unit_Modern;

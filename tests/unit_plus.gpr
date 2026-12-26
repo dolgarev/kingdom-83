@@ -1,0 +1,19 @@
+project Unit_Plus is
+   for Source_Dirs use (".", "../kingdom_83_plus/src");
+   for Source_Files use
+     ("kingdom_plus_tests.adb", "kingdom_logic.ads", "kingdom_logic.adb");
+   for Object_Dir use "dest/obj/unit_plus";
+   for Exec_Dir use "dest";
+   for Main use ("kingdom_plus_tests.adb");
+
+   package Builder is
+      for Executable ("kingdom_plus_tests.adb") use "unit_plus";
+   end Builder;
+
+   package Compiler is
+      --  kingdom_logic is Ada 83 code; compiling it in Ada 2022 mode triggers
+      --  the obsolescent-name warning for Text_IO, which -gnatwJ suppresses.
+      for Default_Switches ("Ada") use
+        ("-gnat2022", "-gnatwa", "-gnatwJ", "-O2");
+   end Compiler;
+end Unit_Plus;
