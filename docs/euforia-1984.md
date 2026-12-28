@@ -210,7 +210,8 @@ and record grain used for seed.
 
 ### 7.2. Labor scalar
 
-After sowing, compute the normalized reference helper:
+After feeding has applied famine deaths (section 7.3), compute the normalized
+reference helper using the post-famine population:
 
 ```text
 Labor_Base = max(0, (10 * population - seeded_acres) / 20)
@@ -218,8 +219,9 @@ Labor_Base = max(0, (10 * population - seeded_acres) / 20)
 
 The reference harvest-area cap uses
 `Labor_Cap = 10 * (population - 2 * Labor_Base)` and harvested area is
-`min(seeded_acres, Labor_Cap)`. Under the enforced sowing limits this equals
-`seeded_acres`; the formula is retained for behavioral fidelity and
+`min(seeded_acres, Labor_Cap)`. Before famine this equals `seeded_acres`, but
+famine can reduce the population below the seeded-area labor limit and clamp
+the harvested area; the formula is retained for behavioral fidelity and
 `Labor_Base` is used in the war formulas.
 
 ### 7.3. Food and feeding

@@ -215,6 +215,20 @@ package Euforia_1984.Logic with SPARK_Mode => On is
                   and then State.Food_Allocated = Amount
                   and then State.Food_Used = Amount;
 
+   procedure Resolve_Feeding (State : in out Game_State)
+     with Pre  => Invariant (State),
+          Post => Invariant (State);
+
+   procedure Process_Harvest_And_Rats (State : in out Game_State)
+     with Pre  => Invariant (State),
+          Post => Invariant (State);
+
+   procedure Process_Epidemics_And_Population
+     (State    : in out Game_State;
+      Eligible : Boolean)
+     with Pre  => Invariant (State),
+          Post => Invariant (State);
+
    function Rating (State : Game_State) return Long_Integer is
      (Deposition_Threshold - State.Unrest);
 end Euforia_1984.Logic;
