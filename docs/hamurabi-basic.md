@@ -26,6 +26,15 @@ Different reprints contain minor differences (for example, `D<=A` versus
 is treated as the base reference; differences are listed in section 4 and
 resolved by the normalized rules.
 
+The 1978 BASIC listing and the English interface texts taken from it are
+treated as public domain under David H. Ahl's 15 June 2022 public-domain
+dedication. See
+[`NOTICE.md`](../NOTICE.md#hamurabi-provenance-and-licensing) for the
+provenance evidence, attribution, and scope of this project decision. No
+FOCAL source code or FOCAL-specific text is copied into this repository. The
+three Ada implementations and this normalized specification are original work
+released under the repository's MIT License.
+
 ## 2. Classic BASIC: constants and formulas
 
 Notation: `P` is population, `A` is land (acres), `S` is grain (bushels),
