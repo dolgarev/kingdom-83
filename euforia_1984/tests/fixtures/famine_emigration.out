@@ -1,0 +1,37 @@
+KINGDOM OF EUPHORIA - 1984 BASIC EDITION
+An independent Ada 2022 implementation of the 1984 D3-28 BASIC game.
+
+
+Main menu:
+  1. New game
+  2. Help
+  3. Exit
+Choice (1..3): 
+New game. Seed: 12345
+=== Year 1 ===
+Population: 100
+Land: 1500 acres
+Grain: 5000 bushels
+Land price: 29 bushels per acre.
+Acres to buy (0..100000000): Acres to sell (0..100000000): Acres to sow (0..1000): Bushels for food (0..5000): Famine! 100 people starved.
+Rats ate 684 bushels of grain.
+
+=== Year 1 report ===
+  Famine deaths: 100
+  Harvest: yield 8 bushels/acre, total 0 bushels
+  Grain used for food: 0 bushels
+  Grain used for seed: 0 bushels
+  Rats ate: 684 bushels
+  Final population: 0
+  Final land: 1500 acres
+  Final grain: 4316 bushels
+  Unrest: 100
+  Rating: -15
+Ending: the people have emigrated.
+
+
+Main menu:
+  1. New game
+  2. Help
+  3. Exit
+Choice (1..3): Goodbye.

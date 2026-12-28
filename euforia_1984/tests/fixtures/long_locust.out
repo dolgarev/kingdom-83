@@ -1,0 +1,170 @@
+KINGDOM OF EUPHORIA - 1984 BASIC EDITION
+An independent Ada 2022 implementation of the 1984 D3-28 BASIC game.
+
+
+Main menu:
+  1. New game
+  2. Help
+  3. Exit
+Choice (1..3): 
+New game. Seed: 12345
+=== Year 1 ===
+Population: 100
+Land: 1500 acres
+Grain: 5000 bushels
+Land price: 29 bushels per acre.
+Acres to buy (0..100000000): Acres to sell (0..100000000): Acres to sow (0..1000): Bushels for food (0..4000): Rats ate 1094 bushels of grain.
+
+=== Year 1 report ===
+  Births: 13
+  Old-age deaths: 4
+  Harvest: yield 8 bushels/acre, total 8000 bushels
+  Grain used for food: 4000 bushels
+  Grain used for seed: 1000 bushels
+  Rats ate: 1094 bushels
+  Final population: 109
+  Final land: 1500 acres
+  Final grain: 6906 bushels
+  Unrest: 0
+  Rating: 85
+Happy New Year!
+=== Year 2 ===
+Population: 109
+Land: 1500 acres
+Grain: 6906 bushels
+Land price: 24 bushels per acre.
+Acres to buy (0..100000000): Acres to sell (0..100000000): Acres to sow (0..1090): Bushels for food (0..5816): A neighboring kingdom threatens war!
+Demand per mercenary: 87 bushels.
+Mobilize the peasants? (0/1): Mercenaries to hire (0..100000000): Peace negotiations succeeded.
+
+=== Year 2 report ===
+  Births: 14
+  Old-age deaths: 4
+  Disease deaths: 10
+  Harvest: yield 6 bushels/acre, total 6540 bushels
+  Grain used for food: 4360 bushels
+  Grain used for seed: 1090 bushels
+  Mercenaries paid: 435 bushels
+  Final population: 109
+  Final land: 1500 acres
+  Final grain: 7561 bushels
+  Unrest: 8
+  Rating: 77
+Happy New Year!
+=== Year 3 ===
+Population: 109
+Land: 1500 acres
+Grain: 7561 bushels
+Land price: 30 bushels per acre.
+Acres to buy (0..100000000): Acres to sell (0..100000000): Acres to sow (0..1090): Bushels for food (0..6471): A neighboring kingdom threatens war!
+Demand per mercenary: 94 bushels.
+Mobilize the peasants? (0/1): Mercenaries to hire (0..100000000): Peace negotiations succeeded.
+
+=== Year 3 report ===
+  Births: 12
+  Old-age deaths: 7
+  Harvest: yield 5 bushels/acre, total 5450 bushels
+  Grain used for food: 4360 bushels
+  Grain used for seed: 1090 bushels
+  Mercenaries paid: 1410 bushels
+  Final population: 114
+  Final land: 1500 acres
+  Final grain: 6151 bushels
+  Unrest: 13
+  Rating: 72
+Happy New Year!
+=== Year 4 ===
+Population: 114
+Land: 1500 acres
+Grain: 6151 bushels
+Land price: 30 bushels per acre.
+Acres to buy (0..100000000): Acres to sell (0..100000000): Acres to sow (0..1140): Bushels for food (0..5011): 
+=== Year 4 report ===
+  Births: 13
+  Old-age deaths: 5
+  Disease deaths: 11
+  Harvest: yield 8 bushels/acre, total 9120 bushels
+  Grain used for food: 4560 bushels
+  Grain used for seed: 1140 bushels
+  Final population: 111
+  Final land: 1500 acres
+  Final grain: 9571 bushels
+  Unrest: 16
+  Rating: 69
+Happy New Year!
+=== Year 5 ===
+Population: 111
+Land: 1500 acres
+Grain: 9571 bushels
+Land price: 24 bushels per acre.
+Acres to buy (0..100000000): Acres to sell (0..100000000): Acres to sow (0..1110): Bushels for food (0..8461): 
+=== Year 5 report ===
+  Births: 13
+  Old-age deaths: 5
+  Harvest: yield 5 bushels/acre, total 5550 bushels
+  Grain used for food: 4440 bushels
+  Grain used for seed: 1110 bushels
+  Final population: 119
+  Final land: 1500 acres
+  Final grain: 9571 bushels
+  Unrest: 16
+  Rating: 69
+Happy New Year!
+=== Year 6 ===
+Population: 119
+Land: 1500 acres
+Grain: 9571 bushels
+Land price: 27 bushels per acre.
+Acres to buy (0..100000000): Acres to sell (0..100000000): Acres to sow (0..1190): Bushels for food (0..8381): Rats ate 1056 bushels of grain.
+A neighboring kingdom threatens war!
+Demand per mercenary: 96 bushels.
+Mobilize the peasants? (0/1): Mercenaries to hire (0..100000000): Peace negotiations succeeded.
+
+=== Year 6 report ===
+  Births: 13
+  Old-age deaths: 6
+  Harvest: yield 6 bushels/acre, total 7140 bushels
+  Grain used for food: 4760 bushels
+  Grain used for seed: 1190 bushels
+  Mercenaries paid: 1920 bushels
+  Rats ate: 1056 bushels
+  Final population: 126
+  Final land: 1500 acres
+  Final grain: 7785 bushels
+  Unrest: 21
+  Rating: 64
+Happy New Year!
+=== Year 7 ===
+Population: 126
+Land: 1500 acres
+Grain: 7785 bushels
+Land price: 26 bushels per acre.
+Acres to buy (0..100000000): Acres to sell (0..100000000): Acres to sow (0..1260): Bushels for food (0..6525): Locusts swarmed the fields! Harvest yield is 1 bushels per acre.
+A neighboring kingdom threatens war!
+Demand per mercenary: 74 bushels.
+Mobilize the peasants? (0/1): Mercenaries to hire (0..100000000): The war is lost.
+
+=== Year 7 report ===
+  Births: 6
+  Old-age deaths: 3
+  War deaths: 63
+  Land lost in war: 750 acres
+  Harvest: yield 1 bushels/acre, total 1260 bushels
+  Locusts reduced the harvest.
+  Grain used for food: 5040 bushels
+  Grain used for seed: 1260 bushels
+  Mercenaries paid: 740 bushels
+  Grain lost in war: 1372 bushels
+  Final population: 66
+  Final land: 750 acres
+  Final grain: 633 bushels
+  Unrest: 354
+  Rating: -269
+Ending: the king has been deposed and executed.
+
+
+Main menu:
+  1. New game
+  2. Help
+  3. Exit
+Choice (1..3): Goodbye.

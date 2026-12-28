@@ -1,0 +1,70 @@
+KINGDOM OF EUPHORIA - 1984 BASIC EDITION
+An independent Ada 2022 implementation of the 1984 D3-28 BASIC game.
+
+
+Main menu:
+  1. New game
+  2. Help
+  3. Exit
+Choice (1..3): Invalid value. Please enter an integer in 1..3.
+Choice (1..3): Invalid value. Please enter an integer in 1..3.
+Choice (1..3): 
+New game. Seed: 12345
+=== Year 1 ===
+Population: 100
+Land: 1500 acres
+Grain: 5000 bushels
+Land price: 29 bushels per acre.
+Acres to buy (0..100000000): Invalid value. Please enter an integer in 0..100000000.
+Acres to buy (0..100000000): You do not have enough grain or land room for that purchase.
+Acres to buy (0..100000000): Acres to sell (0..100000000): A king without land is not a king!
+Acres to sell (0..100000000): You do not have that much land.
+Acres to sell (0..100000000): Acres to sow (0..1000): Invalid value. Please enter an integer in 0..1000.
+Acres to sow (0..1000): Bushels for food (0..5000): Invalid value. Please enter an integer in 0..5000.
+Bushels for food (0..5000): Rats ate 136 bushels of grain.
+
+=== Year 1 report ===
+  Births: 13
+  Old-age deaths: 4
+  Harvest: yield 8 bushels/acre, total 0 bushels
+  Grain used for food: 4000 bushels
+  Grain used for seed: 0 bushels
+  Rats ate: 136 bushels
+  Final population: 109
+  Final land: 1500 acres
+  Final grain: 864 bushels
+  Unrest: 0
+  Rating: 85
+Happy New Year!
+=== Year 2 ===
+Population: 109
+Land: 1500 acres
+Grain: 864 bushels
+Land price: 24 bushels per acre.
+Acres to buy (0..100000000): Acres to sell (0..100000000): Acres to sow (0..864): Bushels for food (0..864): Famine! 89 people starved.
+A neighboring kingdom threatens war!
+Demand per mercenary: 80 bushels.
+Mobilize the peasants? (0/1): Please answer yes or no (1/0).
+Mobilize the peasants? (0/1): Mercenaries to hire (0..100000000): Invalid value. Please enter an integer in 0..100000000.
+Mercenaries to hire (0..100000000): Peace negotiations succeeded.
+
+=== Year 2 report ===
+  Births: 3
+  Famine deaths: 89
+  Disease deaths: 2
+  Harvest: yield 6 bushels/acre, total 0 bushels
+  Grain used for food: 800 bushels
+  Grain used for seed: 0 bushels
+  Final population: 21
+  Final land: 1500 acres
+  Final grain: 64 bushels
+  Unrest: 89
+  Rating: -4
+Ending: the people have deposed the king.
+
+
+Main menu:
+  1. New game
+  2. Help
+  3. Exit
+Choice (1..3): Goodbye.

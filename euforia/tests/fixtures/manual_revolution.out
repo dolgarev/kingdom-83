@@ -1,0 +1,54 @@
+KINGDOM OF EUPHORIA
+An independent Ada 2022 implementation of the 1998 game by Ponpa Dmitriy.
+Version 1.2 - Ada edition
+
+
+Main menu:
+  1. New game
+  2. Help
+  3. Exit
+Choice (1..3): New game. Seed: 12345
+Year 1 status:
+  Money:    10000 rubles
+  Gold:     0 kg
+  Land:     100 ha
+  Grain:    1000 t
+  Peasants: 100
+  Guards:   100
+An international crisis blocks trade this year.
+Declare war on a neighbor? (y/n): You received an inheritance:
+  Gained Money: 1400
+  Gained Land: 62
+  Gained Grain: 920
+  Gained Peasants: 80
+  Gained Guards: 39
+Distribute grain manually? (y/n): Grain allocated for food (0..1920): Grain allocated for seed (0..1820): Manual allocation: food 100 t, seed 0 t, grain left 1820 t.
+The people have revolted!
+
+=== Final report ===
+Ending: revolution - the people have overthrown the king.
+Final resources:
+  Money:    11400 rubles
+  Gold:     0 kg
+  Land:     162 ha
+  Grain:    1820 t
+  Peasants: 180
+  Guards:   139
+Score breakdown:
+  Money: 11
+  Gold: 0
+  Land: 32
+  Grain: 18
+  Peasants: 9
+  Guards: 13
+  Temples: 0
+  Years: 10
+Total score: 93
+Rating 1: Better suited to herding geese than ruling peasants.
+
+
+Main menu:
+  1. New game
+  2. Help
+  3. Exit
+Choice (1..3): Goodbye.

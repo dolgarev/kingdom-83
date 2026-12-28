@@ -1,0 +1,10 @@
+KINGDOM OF EUPHORIA - 1984 BASIC EDITION
+An independent Ada 2022 implementation of the 1984 D3-28 BASIC game.
+
+
+Main menu:
+  1. New game
+  2. Help
+  3. Exit
+Choice (1..3): 
+Goodbye.
