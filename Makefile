@@ -12,12 +12,13 @@ DOCKER_OPTS = --rm \
 DOCKER_RUN = $(DOCKER) run $(DOCKER_OPTS) $(IMAGE)
 
 .PHONY: image build build-83 build-83-plus build-modern build-euforia \
-	run-83 run-83-plus run-modern run-euforia test shell clean
+	build-euforia-1984 run-83 run-83-plus run-modern run-euforia \
+	run-euforia-1984 test shell clean
 
 image:
 	$(DOCKER) build -t $(IMAGE) .
 
-build: build-83 build-83-plus build-modern build-euforia
+build: build-83 build-83-plus build-modern build-euforia build-euforia-1984
 
 build-83: image
 	mkdir -p kingdom_83/dest
@@ -35,6 +36,10 @@ build-euforia: image
 	mkdir -p euforia/dest
 	$(DOCKER_RUN) gprbuild -P euforia/euforia.gpr
 
+build-euforia-1984: image
+	mkdir -p euforia_1984/dest
+	$(DOCKER_RUN) gprbuild -P euforia_1984/euforia_1984.gpr
+
 run-83: build-83
 	./kingdom_83/dest/kingdom
 
@@ -46,6 +51,9 @@ run-modern: build-modern
 
 run-euforia: build-euforia
 	./euforia/dest/euforia-main
+
+run-euforia-1984: build-euforia-1984
+	./euforia_1984/dest/euforia-1984
 
 test: build
 	mkdir -p tests/dest
@@ -59,11 +67,18 @@ test: build
 		./tests/dest/unit_modern && \
 		./tests/dest/conformance && \
 		./euforia/tests/dest/unit_euforia && \
-		./euforia/tests/dest/conformance_euforia'
+		./euforia/tests/dest/conformance_euforia && \
+		if [ -f euforia_1984/tests/unit_euforia_1984.gpr ]; then \
+			gprbuild -P euforia_1984/tests/unit_euforia_1984.gpr && \
+			gprbuild -P euforia_1984/tests/conformance_euforia_1984.gpr && \
+			./euforia_1984/tests/dest/unit_euforia_1984 && \
+			./euforia_1984/tests/dest/conformance_euforia_1984; \
+		fi'
 
 shell: image
 	$(DOCKER) run -it $(DOCKER_OPTS) $(IMAGE) bash
 
 clean:
 	rm -rf kingdom_83/dest kingdom_83_plus/dest kingdom_modern/dest \
-		euforia/dest euforia/tests/dest tests/dest
+		euforia/dest euforia/tests/dest euforia_1984/dest \
+		euforia_1984/tests/dest tests/dest
