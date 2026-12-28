@@ -35,8 +35,8 @@ events, or fixed game term.
 
 ## 1984 BASIC version for the D3-28
 
-- Listed as **Kingdom** (Basics for the D3-28 computer with a 15IE-00-013
-  display), dated **4 September 1984**.
+- Listed as **Kingdom** (BASIC text for the D3-28 computer with a
+  15IE-00-013 display), dated **4 September 1984** (`1984-09-04`).
 - Source: a PDF copy of a BASIC listing supplied by the project owner; the
   listing is in Russian and includes a byte-table appendix.
 - The PDF is an independent historical artifact. Its license and permission
@@ -50,8 +50,10 @@ locust damage, similar war and epidemic events, and deposition or emigration
 endings. Its details differ, however: locust timing is randomized, war threat
 probability depends on prosperity, rats eat a random fraction of grain,
 discontent has separate deposition and execution thresholds, and a yearly
-numeric rating is printed. A separate implementation of this variant is
-tracked outside the current `euforia` program.
+numeric rating is printed. The normalized rules are in
+[`euforia-1984.md`](euforia-1984.md) and are implemented independently by the
+separate `euforia_1984/` Ada project. No Russian listing text, interface text,
+or byte-table content is copied into that implementation.
 
 ## 1998 C version
 

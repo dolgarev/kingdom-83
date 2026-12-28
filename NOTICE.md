@@ -32,6 +32,25 @@ version in Tom Pittman's *The First Book of Tiny BASIC Programs* (copyright
 status). Their listing text and interface text are not copied into this
 repository; the historical note records provenance and copying restrictions.
 
+## Kingdom 1984 variant provenance
+
+The `euforia_1984/` implementation is an independent Ada 2022 implementation
+of the 1984 BASIC variant of the game, normalized in
+[`docs/euforia-1984.md`](docs/euforia-1984.md).
+
+- Source: a BASIC listing for the D3-28 computer with a 15IE-00-013 display,
+  dated 4 September 1984 (`1984-09-04`), in a PDF supplied by the project
+  owner. The listing is in Russian and includes a byte-table appendix.
+- The PDF license and permission status have not been verified.
+- The Ada source code, English interface, tests, golden fixtures, and
+  documentation were written independently from the normalized rules and
+  observed behavior. No BASIC listing text, Russian interface text, or
+  byte-table content was copied into this repository.
+
+This provenance note does not change the Hamurabi licensing status recorded
+separately, and the MIT License in this repository does not grant rights to
+the third-party 1984 listing PDF.
+
 ## GNAT runtime in statically linked binaries
 
 The `kingdom_modern` and `euforia` projects, and the other statically linked

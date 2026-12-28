@@ -8,12 +8,16 @@ city-state management games:
   - `kingdom_83` — a single-file Ada 83 implementation;
   - `kingdom_83_plus` — a modular Ada 83 implementation;
   - `kingdom_modern` — an Ada 2022 implementation with SPARK-oriented contracts;
-- **Kingdom of Euphoria**, the later 1998 game by Ponpa Dmitriy, represented by
-  `euforia` — a separate Ada 2022 implementation with SPARK-oriented contracts.
+- **Kingdom of Euphoria**, represented by two separate implementations:
+  - `euforia` — an Ada 2022 implementation of the 1998 C version by
+    Ponpa Dmitriy with SPARK-oriented contracts;
+  - `euforia_1984` — an Ada 2022 implementation of the 1984 D3-28 BASIC
+    variant with SPARK-oriented contracts.
 
 All implementations are separate codebases with no shared Ada game core. The
 Hamurabi versions implement the same normalized improved rules derived from the
-classic BASIC listing; Euphoria implements its own normalized rules.
+classic BASIC listing; each Euphoria implementation follows its own normalized
+specification.
 
 ## Quick start
 
@@ -21,12 +25,13 @@ Build and run through Docker (GNAT is not required on the host):
 
 ```bash
 make image      # build the kingdom-83-gnat image
-make build      # build all four implementations
+make build      # build all five implementations
 make test       # build and run unit and conformance tests in Docker
 make run-83     # run the single-file Ada 83 Hamurabi version
 make run-83-plus
 make run-modern
 make run-euforia
+make run-euforia-1984
 ```
 
 The resulting binaries are statically linked and can be run directly on the
@@ -37,9 +42,10 @@ host:
 ./kingdom_83_plus/dest/kingdom
 ./kingdom_modern/dest/kingdom-main
 ./euforia/dest/euforia-main
+./euforia_1984/dest/euforia-1984
 ```
 
-Euphoria uses a random seed by default. Pass `--seed N` (with
+Both Euphoria programs use a random seed by default. Pass `--seed N` (with
 `1 <= N <= 2147483646`) to reproduce a game; tests use seed `12345`.
 
 See [`docs/development.md`](docs/development.md) for the project structure,
@@ -59,6 +65,9 @@ compiler flags, static linking, direct GPRbuild usage, and test details.
 - [`docs/euforia-history.md`](docs/euforia-history.md) — historical variants
   and provenance: the 1981 Tiny BASIC version, the 1984 D3-28 BASIC listing,
   and the 1998 C version, with copyright and copying notes.
+- [`docs/euforia-1984.md`](docs/euforia-1984.md) — the normalized 1984 D3-28
+  BASIC specification for `euforia_1984`: provenance, state, land/grain rules,
+  events, war, unrest, endings, reporting, CLI and normalized quirks.
 - [`docs/development.md`](docs/development.md) — build instructions, project
   layout, static binaries, and the test suite.
 
@@ -75,8 +84,12 @@ CP/M title *Kingdom* is another name for the same game. The specification in
 `docs/hamurabi-basic.md` records the classic BASIC listing used as the
 reference for the normalized rules.
 
-*Kingdom of Euphoria* is a later game by Ponpa Dmitriy (41PDM, 1998), inspired
-by Hamurabi and adding exchange trading, caravans, diplomacy, royal events and
-war. The upstream source repository is
+*Kingdom of Euphoria* is a later family of games with earlier 1981 Tiny BASIC
+and 1984 D3-28 BASIC variants (see `docs/euforia-history.md`). The 1998 C
+version by Ponpa Dmitriy (41PDM) added exchange trading, caravans, diplomacy,
+royal events and war to the earlier Hamurabi-like core. The upstream source
+repository is
 <https://github.com/sergev/vak-opensource/tree/master/games/euforia>;
-`docs/euforia.md` records its provenance and the normalized rules used here.
+`docs/euforia.md` records its provenance and the normalized rules used by
+`euforia/`, while `docs/euforia-1984.md` records the 1984 rules used by
+`euforia_1984/`.
