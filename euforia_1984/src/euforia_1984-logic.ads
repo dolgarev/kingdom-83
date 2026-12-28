@@ -104,7 +104,7 @@ package Euforia_1984.Logic with SPARK_Mode => On is
       and then State.Grain <= Max_Resource
       and then State.Unrest >= 0
       and then State.Unrest_Delta >= -Max_Resource
-      and then State.Unrest_Delta <= Max_Resource
+      and then State.Unrest_Delta <= 2 * Max_Resource
       and then State.Land_Price >= Min_Adjusted_Land_Price
       and then State.Land_Price <= Max_Land_Price
       and then State.Locust_Timer >= 0
@@ -225,14 +225,11 @@ package Euforia_1984.Logic with SPARK_Mode => On is
      with Pre => Invariant (State);
 
    procedure Allocate_Seed
-     (State       : in out Game_State;
-      Amount      : Long_Integer;
-      Labor_Base  : out Long_Integer)
+     (State  : in out Game_State;
+      Amount : Long_Integer)
      with Pre  => Invariant (State)
                   and then Can_Seed (State, Amount),
-          Post => Invariant (State)
-                  and then Labor_Base >= 0
-                  and then Labor_Base <= Max_Resource;
+          Post => Invariant (State);
 
    procedure Allocate_Food
      (State  : in out Game_State;

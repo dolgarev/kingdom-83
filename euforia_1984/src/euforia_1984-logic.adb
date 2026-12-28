@@ -183,22 +183,22 @@ package body Euforia_1984.Logic with SPARK_Mode => On is
    end Can_Seed;
 
    procedure Allocate_Seed
-     (State      : in out Game_State;
-      Amount     : Long_Integer;
-      Labor_Base : out Long_Integer)
+     (State  : in out Game_State;
+      Amount : Long_Integer)
    is
       Ten_Pop : Long_Integer;
+      Base    : Long_Integer;
    begin
       State.Grain := State.Grain - Amount * Seeding_Per_Acre;
       State.Seeded_Acres := Amount;
       State.Seed_Used := Amount * Seeding_Per_Acre;
       Ten_Pop := State.Population * 10;
       if Ten_Pop >= Amount then
-         Labor_Base := (Ten_Pop - Amount) / 20;
+         Base := (Ten_Pop - Amount) / 20;
       else
-         Labor_Base := 0;
+         Base := 0;
       end if;
-      State.Labor_Base := Labor_Base;
+      State.Labor_Base := Base;
    end Allocate_Seed;
 
    procedure Allocate_Food
