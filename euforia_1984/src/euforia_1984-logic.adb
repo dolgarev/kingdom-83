@@ -476,7 +476,7 @@ package body Euforia_1984.Logic with SPARK_Mode => On is
       State.War_Weight := W;
 
       RNG.Unit_Roll (State.Random, Roll);
-      if Roll > W then
+      if Roll < W then
          State.War_Result := War_Peace;
       else
          if N1 >= Quantity_Base / 2 then

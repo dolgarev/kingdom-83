@@ -323,7 +323,7 @@ If threatened:
      and `Max_Weight = 50 * Q + 1` saturates safely. Saturation preserves
      comparisons and floor `10/W`, `50/W` increments.
 5. Draw one `Unit_Roll`:
-   - if `roll > W` (peaceful settlement), report peace and skip battle;
+   - if `roll < W` (peaceful settlement), report peace and skip battle;
    - otherwise war occurs.
 6. For war, compute victory chance `R` scaled by `Q`:
    - if `N1 >= 0.5` (`N1_scaled >= Q/2`):

@@ -1,0 +1,23 @@
+KINGDOM OF EUPHORIA - 1984 BASIC EDITION
+An independent Ada 2022 implementation of the 1984 D3-28 BASIC game.
+
+
+Main menu:
+  1. New game
+  2. Help
+  3. Exit
+Choice (1..3): 
+Kingdom of Euphoria - 1984 BASIC variant - Help
+Rule until the people emigrate, depose you, or mercenaries seize power.
+Each person needs 40 bushels of grain per year; feed them well.
+You may buy land, or sell land but never the last acre.
+Sow up to 10 acres per person at 1 bushel per acre; harvest is usually 5-8 bushels per acre.
+Locusts, rats, epidemics, and war can reduce your harvest and population.
+Unrest at 85 deposes you; at 100 you are executed. The yearly rating is 85 minus unrest.
+
+
+Main menu:
+  1. New game
+  2. Help
+  3. Exit
+Choice (1..3): Goodbye.

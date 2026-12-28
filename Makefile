@@ -68,12 +68,10 @@ test: build
 		./tests/dest/conformance && \
 		./euforia/tests/dest/unit_euforia && \
 		./euforia/tests/dest/conformance_euforia && \
-		if [ -f euforia_1984/tests/unit_euforia_1984.gpr ]; then \
-			gprbuild -P euforia_1984/tests/unit_euforia_1984.gpr && \
-			gprbuild -P euforia_1984/tests/conformance_euforia_1984.gpr && \
-			./euforia_1984/tests/dest/unit_euforia_1984 && \
-			./euforia_1984/tests/dest/conformance_euforia_1984; \
-		fi'
+		gprbuild -P euforia_1984/tests/unit_euforia_1984.gpr && \
+		gprbuild -P euforia_1984/tests/conformance_euforia_1984.gpr && \
+		./euforia_1984/tests/dest/unit_euforia_1984 && \
+		./euforia_1984/tests/dest/conformance_euforia_1984'
 
 shell: image
 	$(DOCKER) run -it $(DOCKER_OPTS) $(IMAGE) bash

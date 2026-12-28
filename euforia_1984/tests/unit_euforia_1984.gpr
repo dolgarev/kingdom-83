@@ -1,0 +1,19 @@
+project Unit_Euforia_1984 is
+   for Source_Dirs use (".", "../src");
+   for Source_Files use
+     ("euforia_1984_tests.adb", "euforia_1984.ads",
+      "euforia_1984-rng.ads", "euforia_1984-rng.adb",
+      "euforia_1984-logic.ads", "euforia_1984-logic.adb");
+   for Object_Dir use "dest/obj/unit_euforia_1984";
+   for Exec_Dir use "dest";
+   for Main use ("euforia_1984_tests.adb");
+
+   package Builder is
+      for Executable ("euforia_1984_tests.adb") use "unit_euforia_1984";
+   end Builder;
+
+   package Compiler is
+      for Default_Switches ("Ada") use
+        ("-gnat2022", "-gnatwa", "-gnata", "-O2");
+   end Compiler;
+end Unit_Euforia_1984;

@@ -1,0 +1,67 @@
+KINGDOM OF EUPHORIA - 1984 BASIC EDITION
+An independent Ada 2022 implementation of the 1984 D3-28 BASIC game.
+
+
+Main menu:
+  1. New game
+  2. Help
+  3. Exit
+Choice (1..3): 
+New game. Seed: 12345
+=== Year 1 ===
+Population: 100
+Land: 1500 acres
+Grain: 5000 bushels
+Land price: 29 bushels per acre.
+Acres to buy (0..100000000): Acres to sell (0..100000000): Too much land is offered; the price drops to 28 bushels per acre.
+Sold 200 acres for 5600 bushels.
+Acres to sow (0..1000): Bushels for food (0..9600): Rats ate 1861 bushels of grain.
+
+=== Year 1 report ===
+  Births: 13
+  Old-age deaths: 4
+  Land sold: 200 acres
+  Grain received for land: 5600 bushels
+  Harvest: yield 8 bushels/acre, total 8000 bushels
+  Grain used for food: 4000 bushels
+  Grain used for seed: 1000 bushels
+  Rats ate: 1861 bushels
+  Final population: 109
+  Final land: 1300 acres
+  Final grain: 11739 bushels
+  Unrest: 0
+  Rating: 85
+Happy New Year!
+=== Year 2 ===
+Population: 109
+Land: 1300 acres
+Grain: 11739 bushels
+Land price: 24 bushels per acre.
+Acres to buy (0..100000000): Bought 100 acres for 2400 bushels.
+Acres to sow (0..1090): Bushels for food (0..8249): A neighboring kingdom threatens war!
+Demand per mercenary: 93 bushels.
+Mobilize the peasants? (0/1): Mercenaries to hire (0..100000000): Peace negotiations succeeded.
+
+=== Year 2 report ===
+  Births: 14
+  Old-age deaths: 4
+  Disease deaths: 10
+  Land bought: 100 acres
+  Grain paid for land: 2400 bushels
+  Harvest: yield 6 bushels/acre, total 6540 bushels
+  Grain used for food: 4360 bushels
+  Grain used for seed: 1090 bushels
+  Mercenaries paid: 930 bushels
+  Final population: 109
+  Final land: 1400 acres
+  Final grain: 9499 bushels
+  Unrest: 8
+  Rating: 77
+Happy New Year!
+=== Year 3 ===
+Population: 109
+Land: 1400 acres
+Grain: 9499 bushels
+Land price: 30 bushels per acre.
+Acres to buy (0..100000000): 
+Goodbye.
