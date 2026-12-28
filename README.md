@@ -73,8 +73,16 @@ compiler flags, static linking, direct GPRbuild usage, and test details.
 
 ## License
 
-This project is released under the MIT License; see [LICENSE](LICENSE).
-Provenance and third-party runtime notices are in [NOTICE.md](NOTICE.md).
+The repository's own source code, tests, golden fixtures, and documentation
+are released under the MIT License; see [LICENSE](LICENSE). Provenance and
+third-party notices are in [NOTICE.md](NOTICE.md).
+
+The classic 1978 BASIC Hamurabi listing and the English interface texts taken
+from it are treated as public domain under David H. Ahl's 15 June 2022
+public-domain dedication; see
+[`NOTICE.md`](NOTICE.md#hamurabi-provenance-and-licensing). Statically linked
+binaries include the GNAT runtime under GPLv3 with the GCC Runtime Library
+Exception 3.1; the applicable license texts are in `LICENSES/`.
 
 ## Historical context
 
