@@ -17,6 +17,14 @@ package body Euforia_1984.Logic with SPARK_Mode => On is
          Labor_Base => 0,
          Food_Allocated => 0,
          Mercenaries_Hired => 0,
+         War_Phase => War_Not_Ready,
+         War_Result => War_None,
+         War_Eligible => False,
+         War_W1 => 0,
+         War_Weight => 0,
+         War_Wage => 0,
+         War_N1 => 0,
+         Mercenary_Robbery => False,
          Births => 0,
          Old_Age_Deaths => 0,
          Famine_Deaths => 0,
@@ -344,4 +352,265 @@ package body Euforia_1984.Logic with SPARK_Mode => On is
       end if;
       State.Population := New_Population;
    end Process_Epidemics_And_Population;
+
+   function Scale_Multiply
+     (A       : Long_Integer;
+      B       : Long_Integer;
+      Div     : Long_Integer;
+      Cap     : Long_Integer) return Long_Integer
+   is
+      Threshold : Long_Integer;
+   begin
+      if A = 0 or else B = 0 then
+         return 0;
+      end if;
+      Threshold := (Cap * Div) / A;
+      if B > Threshold then
+         return Cap;
+      end if;
+      return (A * B) / Div;
+   end Scale_Multiply;
+
+   procedure Begin_War_Phase (State : in out Game_State) is
+      W1 : Long_Integer;
+      W2 : Long_Integer;
+      W3 : Long_Integer;
+      Roll : Long_Integer;
+      Wage : Long_Integer;
+   begin
+      State.Mercenaries_Hired := 0;
+      State.War_Result := War_None;
+      State.Mercenary_Robbery := False;
+      State.War_W1 := 0;
+      State.War_Weight := 0;
+      State.War_Wage := 0;
+      State.War_N1 := 0;
+
+      if State.Population < War_Min_Population then
+         State.War_Eligible := False;
+         State.War_Phase := War_Skipped;
+         return;
+      end if;
+
+      State.War_Eligible := True;
+
+      W2 := (State.Land * Quantity_Base) / (State.Population * 15);
+      if W2 > Quantity_Base then
+         W2 := W2 - Quantity_Base;
+      else
+         W2 := 0;
+      end if;
+
+      W1 := (State.Grain * Quantity_Base) / (State.Population * 50);
+      if W1 > Quantity_Base then
+         W1 := W1 - Quantity_Base;
+      else
+         W1 := 0;
+      end if;
+
+      W3 := 150_000 + (15 * (Quantity_Base + W1 + W2)) / 100;
+      if W3 > 600_000 then
+         W3 := 600_000;
+      end if;
+
+      RNG.Unit_Roll (State.Random, Roll);
+      if Roll >= W3 then
+         State.War_Phase := War_No_Threat;
+         return;
+      end if;
+
+      State.War_Phase := War_Threat;
+      State.War_W1 := W1;
+      RNG.Unit_Roll (State.Random, Roll);
+      Wage := 70 + (30 * Roll + 15 * W1) / Quantity_Base;
+      if Wage > Max_Resource then
+         Wage := Max_Resource;
+      end if;
+      State.War_Wage := Wage;
+   end Begin_War_Phase;
+
+   function Mobilization_Available (State : Game_State) return Boolean is
+     (State.Population - State.Labor_Base >= 1);
+
+   procedure Resolve_War_Phase
+     (State       : in out Game_State;
+      Mobilize    : Boolean;
+      Mercenaries : Long_Integer)
+   is
+      Pop_Before   : constant Long_Integer := State.Population;
+      Land_Before  : constant Long_Integer := State.Land;
+      Grain_Before : constant Long_Integer := State.Grain;
+      W            : Long_Integer := 250_000;
+      Boost        : Long_Integer;
+      Diff         : Long_Integer;
+      N1           : Long_Integer;
+      Roll         : Long_Integer;
+      R            : Long_Integer;
+      Sq_Term      : Long_Integer;
+      Deaths       : Long_Integer;
+      Land_Gain    : Long_Integer;
+      Grain_Gain   : Long_Integer;
+      Land_Loss    : Long_Integer;
+      Grain_Loss   : Long_Integer;
+      Cost         : Long_Integer;
+      Rob_Deaths   : Long_Integer;
+      Rob_Grain    : Long_Integer;
+   begin
+      if Mobilize and then Mobilization_Available (State) then
+         State.Unrest_Delta := State.Unrest_Delta + 5;
+         Diff := State.Population - State.Labor_Base;
+         Boost := (825 * Diff * Quantity_Base) / (100 * State.Land);
+         if Boost >= Max_Weight_Scaled - W then
+            W := Max_Weight_Scaled;
+         else
+            W := W + Boost;
+         end if;
+      end if;
+
+      State.Mercenaries_Hired := Mercenaries;
+      N1 := (75 * (Mercenaries + State.Labor_Base) * Quantity_Base)
+        / State.Land;
+      State.War_N1 := N1;
+      W := Scale_Multiply
+        (W, N1 + 100_000, Quantity_Base, Max_Weight_Scaled);
+      State.War_Weight := W;
+
+      RNG.Unit_Roll (State.Random, Roll);
+      if Roll > W then
+         State.War_Result := War_Peace;
+      else
+         if N1 >= Quantity_Base / 2 then
+            R := Scale_Multiply
+              (W, 100_000 + N1, Quantity_Base, Quantity_Base);
+         else
+            Sq_Term := (2 * N1 * N1) / Quantity_Base;
+            R := Scale_Multiply
+              (W, 100_000 + Sq_Term, Quantity_Base, Quantity_Base);
+         end if;
+         RNG.Unit_Roll (State.Random, Roll);
+         if Roll < R then
+            State.War_Result := War_Victory;
+            Deaths := Pop_Before / 4;
+            State.Population := Pop_Before - Deaths;
+            State.War_Deaths := Deaths;
+            Land_Gain := Land_Before / 2;
+            if Land_Gain > Max_Resource - Land_Before then
+               State.Land := Max_Resource;
+            else
+               State.Land := Land_Before + Land_Gain;
+            end if;
+            State.Land_War_Change := State.Land_War_Change + Land_Gain;
+            Grain_Gain := Grain_Before / 4;
+            if Grain_Gain > Max_Resource - Grain_Before then
+               State.Grain := Max_Resource;
+            else
+               State.Grain := Grain_Before + Grain_Gain;
+            end if;
+            State.Grain_War_Change :=
+              State.Grain_War_Change + Grain_Gain;
+            State.Unrest_Delta := State.Unrest_Delta
+              + (10 * Quantity_Base) / W;
+         else
+            State.War_Result := War_Defeat;
+            Deaths := Pop_Before / 2;
+            State.Population := Pop_Before - Deaths;
+            State.War_Deaths := Deaths;
+            Land_Loss := Land_Before / 2;
+            State.Land := Land_Before - Land_Loss;
+            State.Land_War_Change := State.Land_War_Change - Land_Loss;
+            Grain_Loss := Grain_Before / 2;
+            State.Grain := Grain_Before - Grain_Loss;
+            State.Grain_War_Change :=
+              State.Grain_War_Change - Grain_Loss;
+            State.Unrest_Delta := State.Unrest_Delta
+              + (50 * Quantity_Base) / W;
+         end if;
+      end if;
+
+      Cost := State.Mercenaries_Hired * State.War_Wage;
+      if Cost <= State.Grain then
+         State.Grain := State.Grain - Cost;
+         State.Mercenary_Payment := Cost;
+         State.Mercenary_Robbery := False;
+      else
+         Rob_Deaths := (3 * State.Population) / 4;
+         Rob_Grain := (3 * State.Grain) / 4;
+         State.Population := State.Population - Rob_Deaths;
+         State.Grain := State.Grain - Rob_Grain;
+         State.Robbery_Deaths := Rob_Deaths;
+         State.Grain_Robbery_Loss := Rob_Grain;
+         State.Mercenary_Payment := 0;
+         State.Mercenary_Robbery := True;
+      end if;
+
+      State.War_Phase := War_Not_Ready;
+   end Resolve_War_Phase;
+
+   function Evaluate_Ending (State : Game_State) return Ending_Kind is
+   begin
+      if State.Population <= Emigration_Threshold then
+         return Emigrated;
+      elsif State.Unrest >= Execution_Threshold then
+         return Executed;
+      elsif State.Unrest >= Deposition_Threshold then
+         return Deposed;
+      elsif State.Mercenaries_Hired > 0
+        and then State.Mercenaries_Hired * State.Grain
+          >= 100 * State.Population * State.Population
+      then
+         return Mercenaries_Seized_Power;
+      else
+         return In_Progress;
+      end if;
+   end Evaluate_Ending;
+
+   procedure Finish_Year (State : in out Game_State) is
+      New_Unrest : Long_Integer := State.Unrest + State.Unrest_Delta;
+   begin
+      if New_Unrest < 0 then
+         New_Unrest := 0;
+      end if;
+      State.Unrest := New_Unrest;
+      State.Rating := Deposition_Threshold - New_Unrest;
+      State.Ending := Evaluate_Ending (State);
+   end Finish_Year;
+
+   procedure Advance_Year (State : in out Game_State) is
+   begin
+      State.Year := State.Year + 1;
+      State.Unrest_Delta := 0;
+      State.Seeded_Acres := 0;
+      State.Labor_Base := 0;
+      State.Food_Allocated := 0;
+      State.Mercenaries_Hired := 0;
+      State.War_Phase := War_Not_Ready;
+      State.War_Result := War_None;
+      State.War_Eligible := False;
+      State.War_W1 := 0;
+      State.War_Weight := 0;
+      State.War_Wage := 0;
+      State.War_N1 := 0;
+      State.Mercenary_Robbery := False;
+      State.Births := 0;
+      State.Old_Age_Deaths := 0;
+      State.Famine_Deaths := 0;
+      State.Disease_Deaths := 0;
+      State.War_Deaths := 0;
+      State.Robbery_Deaths := 0;
+      State.Land_Bought := 0;
+      State.Land_Sold := 0;
+      State.Land_War_Change := 0;
+      State.Grain_Land_Paid := 0;
+      State.Grain_Land_Received := 0;
+      State.Harvest_Yield := 0;
+      State.Harvest_Amount := 0;
+      State.Locust_Occurred := False;
+      State.Food_Used := 0;
+      State.Seed_Used := 0;
+      State.Rats_Loss := 0;
+      State.Mercenary_Payment := 0;
+      State.Grain_War_Change := 0;
+      State.Grain_Robbery_Loss := 0;
+      State.Ending := In_Progress;
+   end Advance_Year;
 end Euforia_1984.Logic;

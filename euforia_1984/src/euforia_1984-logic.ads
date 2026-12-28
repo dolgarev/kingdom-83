@@ -21,6 +21,20 @@ package Euforia_1984.Logic with SPARK_Mode => On is
    Deposition_Threshold : constant Long_Integer := 85;
    Execution_Threshold : constant Long_Integer := 100;
    Emigration_Threshold : constant Long_Integer := 1;
+   War_Min_Population : constant Long_Integer := 2;
+   Max_Weight_Scaled : constant Long_Integer := 50 * Quantity_Base + 1;
+
+   type War_Phase_Kind is
+     (War_Not_Ready,
+      War_Skipped,
+      War_No_Threat,
+      War_Threat);
+
+   type War_Result_Kind is
+     (War_None,
+      War_Peace,
+      War_Victory,
+      War_Defeat);
 
    type Ending_Kind is
      (In_Progress,
@@ -44,6 +58,15 @@ package Euforia_1984.Logic with SPARK_Mode => On is
       Labor_Base : Long_Integer := 0;
       Food_Allocated : Long_Integer := 0;
       Mercenaries_Hired : Long_Integer := 0;
+
+      War_Phase : War_Phase_Kind := War_Not_Ready;
+      War_Result : War_Result_Kind := War_None;
+      War_Eligible : Boolean := False;
+      War_W1 : Long_Integer := 0;
+      War_Weight : Long_Integer := 0;
+      War_Wage : Long_Integer := 0;
+      War_N1 : Long_Integer := 0;
+      Mercenary_Robbery : Boolean := False;
 
       Births : Long_Integer := 0;
       Old_Age_Deaths : Long_Integer := 0;
@@ -94,6 +117,12 @@ package Euforia_1984.Logic with SPARK_Mode => On is
       and then State.Food_Allocated <= Max_Resource
       and then State.Mercenaries_Hired >= 0
       and then State.Mercenaries_Hired <= Max_Resource
+      and then State.War_W1 >= 0
+      and then State.War_Weight >= 0
+      and then State.War_Weight <= Max_Weight_Scaled
+      and then State.War_Wage >= 0
+      and then State.War_Wage <= Max_Resource
+      and then State.War_N1 >= 0
       and then State.Births >= 0
       and then State.Old_Age_Deaths >= 0
       and then State.Famine_Deaths >= 0
@@ -228,6 +257,38 @@ package Euforia_1984.Logic with SPARK_Mode => On is
       Eligible : Boolean)
      with Pre  => Invariant (State),
           Post => Invariant (State);
+
+   procedure Begin_War_Phase (State : in out Game_State)
+     with Pre  => Invariant (State),
+          Post => Invariant (State);
+
+   function Mobilization_Available (State : Game_State) return Boolean
+     with Pre => Invariant (State);
+
+   procedure Resolve_War_Phase
+     (State       : in out Game_State;
+      Mobilize    : Boolean;
+      Mercenaries : Long_Integer)
+     with Pre  => Invariant (State)
+                  and then State.War_Phase = War_Threat
+                  and then State.Land >= 1
+                  and then Mercenaries >= 0
+                  and then Mercenaries <= Max_Resource,
+          Post => Invariant (State);
+
+   function Evaluate_Ending (State : Game_State) return Ending_Kind
+     with Pre => Invariant (State);
+
+   procedure Finish_Year (State : in out Game_State)
+     with Pre  => Invariant (State),
+          Post => Invariant (State);
+
+   procedure Advance_Year (State : in out Game_State)
+     with Pre  => Invariant (State)
+                  and then State.Ending = In_Progress
+                  and then State.Year < Max_Resource,
+          Post => Invariant (State)
+                  and then State.Ending = In_Progress;
 
    function Rating (State : Game_State) return Long_Integer is
      (Deposition_Threshold - State.Unrest);
